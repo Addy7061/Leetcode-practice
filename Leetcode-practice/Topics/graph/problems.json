@@ -5,8 +5,28 @@
     "name": "Graph Theory",
     "tagId": "24"
   },
-  "updatedAt": "2026-11-19T13:53:35.056Z",
+  "updatedAt": "2026-11-29T06:25:40.902Z",
   "problems": [
+    {
+      "frontendId": "2076",
+      "title": "Process Restricted Friend Requests",
+      "slug": "process-restricted-friend-requests",
+      "problemName": "2076-process-restricted-friend-requests",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/process-restricted-friend-requests/",
+      "folderPath": "Leetcode-practice/2076-process-restricted-friend-requests/",
+      "readmePath": "Leetcode-practice/2076-process-restricted-friend-requests/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "2076-process-restricted-friend-requests.java",
+          "path": "Leetcode-practice/2076-process-restricted-friend-requests/2076-process-restricted-friend-requests.java",
+          "sha": "e6f24bef17cf53bf356e5cf3f2e2fe33acfdcd71",
+          "lastSyncedAt": "2026-11-29T06:25:40.902Z"
+        }
+      ]
+    },
     {
       "frontendId": "3600",
       "title": "Maximize Spanning Tree Stability with Upgrades",
