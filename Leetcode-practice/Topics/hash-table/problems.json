@@ -5,8 +5,28 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-11-29T06:25:26.843Z",
+  "updatedAt": "2026-11-30T06:11:40.262Z",
   "problems": [
+    {
+      "frontendId": "1357",
+      "title": "Apply Discount Every n Orders",
+      "slug": "apply-discount-every-n-orders",
+      "problemName": "1357-apply-discount-every-n-orders",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/apply-discount-every-n-orders/",
+      "folderPath": "Leetcode-practice/1357-apply-discount-every-n-orders/",
+      "readmePath": "Leetcode-practice/1357-apply-discount-every-n-orders/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "1357-apply-discount-every-n-orders.java",
+          "path": "Leetcode-practice/1357-apply-discount-every-n-orders/1357-apply-discount-every-n-orders.java",
+          "sha": "7b07ba0b2e36d0d9e49960bfdba2a51ad077ed85",
+          "lastSyncedAt": "2026-11-30T06:11:40.262Z"
+        }
+      ]
+    },
     {
       "frontendId": "1980",
       "title": "Find Unique Binary String",
