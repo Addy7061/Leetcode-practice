@@ -5,7 +5,7 @@
     "name": "Union-Find",
     "tagId": "23"
   },
-  "updatedAt": "2026-11-29T06:25:40.902Z",
+  "updatedAt": "2026-11-30T06:11:13.195Z",
   "problems": [
     {
       "frontendId": "2076",
@@ -23,7 +23,7 @@
           "filename": "2076-process-restricted-friend-requests.java",
           "path": "Leetcode-practice/2076-process-restricted-friend-requests/2076-process-restricted-friend-requests.java",
           "sha": "e6f24bef17cf53bf356e5cf3f2e2fe33acfdcd71",
-          "lastSyncedAt": "2026-11-29T06:25:40.902Z"
+          "lastSyncedAt": "2026-11-30T06:11:13.195Z"
         }
       ]
     },
