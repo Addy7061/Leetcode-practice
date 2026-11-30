@@ -5,19 +5,16 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 57 | 20 | 29 | 8 |
+| 60 | 23 | 29 | 8 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 2 days | 12 days | 45 |
+| 5 days | 12 days | 48 |
 
 | Date | Problems |
 | --- | ---: |
-| 2026-04-17 | 1 |
-| 2026-07-27 | 4 |
-| 2026-11-05 | 1 |
 | 2026-11-06 | 2 |
 | 2026-11-16 | 2 |
 | 2026-11-17 | 1 |
@@ -29,27 +26,30 @@ Contains topicwise list of solved problems.
 | 2026-11-24 | 1 |
 | 2026-11-26 | 1 |
 | 2026-11-27 | 1 |
+| 2026-11-28 | 1 |
+| 2026-11-29 | 1 |
+| 2026-11-30 | 1 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 37 | 65% |
-| Matrix | 15 | 26% |
-| String | 15 | 26% |
-| Binary Search | 10 | 18% |
-| Prefix Sum | 10 | 18% |
-| Sorting | 10 | 18% |
-| Dynamic Programming | 9 | 16% |
-| Greedy | 9 | 16% |
-| Math | 9 | 16% |
-| Hash Table | 7 | 12% |
+| Array | 39 | 65% |
+| Matrix | 15 | 25% |
+| String | 15 | 25% |
+| Sorting | 11 | 18% |
+| Binary Search | 10 | 17% |
+| Greedy | 10 | 17% |
+| Prefix Sum | 10 | 17% |
+| Dynamic Programming | 9 | 15% |
+| Math | 9 | 15% |
+| Hash Table | 8 | 13% |
 
 ## Topics
 
 | Topic | Problems |
 | --- | ---: |
-| [Array](Topics/array/) | 40 |
+| [Array](Topics/array/) | 42 |
 | [Backtracking](Topics/backtracking/) | 3 |
 | [Binary Search](Topics/binary-search/) | 11 |
 | [Binary Tree](Topics/binary-tree/) | 1 |
@@ -58,16 +58,16 @@ Contains topicwise list of solved problems.
 | [Counting Sort](Topics/counting-sort/) | 1 |
 | [Data Stream](Topics/data-stream/) | 1 |
 | [Depth-First Search](Topics/depth-first-search/) | 2 |
-| [Design](Topics/design/) | 2 |
+| [Design](Topics/design/) | 3 |
 | [Divide and Conquer](Topics/divide-and-conquer/) | 4 |
 | [Dynamic Programming](Topics/dynamic-programming/) | 10 |
 | [Enumeration](Topics/enumeration/) | 3 |
 | [Fermat's Little Theorem](Topics/fermats-little-theorem/) | 1 |
-| [Graph Theory](Topics/graph/) | 1 |
-| [Greedy](Topics/greedy/) | 9 |
+| [Graph Theory](Topics/graph/) | 2 |
+| [Greedy](Topics/greedy/) | 10 |
 | [Hash Function](Topics/hash-function/) | 1 |
-| [Hash Table](Topics/hash-table/) | 8 |
-| [Heap (Priority Queue)](Topics/heap-priority-queue/) | 4 |
+| [Hash Table](Topics/hash-table/) | 9 |
+| [Heap (Priority Queue)](Topics/heap-priority-queue/) | 5 |
 | [Math](Topics/math/) | 11 |
 | [Matrix](Topics/matrix/) | 16 |
 | [Merge Sort](Topics/merge-sort/) | 1 |
@@ -81,12 +81,12 @@ Contains topicwise list of solved problems.
 | [Segment Tree](Topics/segment-tree/) | 1 |
 | [Simulation](Topics/simulation/) | 4 |
 | [Sliding Window](Topics/sliding-window/) | 4 |
-| [Sorting](Topics/sorting/) | 11 |
+| [Sorting](Topics/sorting/) | 12 |
 | [Stack](Topics/stack/) | 1 |
 | [String](Topics/string/) | 16 |
 | [String Matching](Topics/string-matching/) | 1 |
 | [Suffix Array](Topics/suffix-array/) | 1 |
 | [Tree](Topics/tree/) | 2 |
 | [Two Pointers](Topics/two-pointers/) | 4 |
-| [Union-Find](Topics/union-find/) | 2 |
+| [Union-Find](Topics/union-find/) | 3 |
 <!---LeetHub Summary End-->
