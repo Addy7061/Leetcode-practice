@@ -5,7 +5,7 @@
     "name": "Binary Search",
     "tagId": "11"
   },
-  "updatedAt": "2026-11-30T06:11:51.191Z",
+  "updatedAt": "2026-12-01T07:32:58.521Z",
   "problems": [
     {
       "frontendId": "4",
@@ -124,6 +124,26 @@
           "path": "Leetcode-practice/0704-binary-search/0704-binary-search.java",
           "sha": "81292450927b01e1a8c0578d04b39fe49fb1c99f",
           "lastSyncedAt": "2026-11-28T10:42:07.653Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1201",
+      "title": "Ugly Number III",
+      "slug": "ugly-number-iii",
+      "problemName": "1201-ugly-number-iii",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/ugly-number-iii/",
+      "folderPath": "Leetcode-practice/1201-ugly-number-iii/",
+      "readmePath": "Leetcode-practice/1201-ugly-number-iii/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "1201-ugly-number-iii.java",
+          "path": "Leetcode-practice/1201-ugly-number-iii/1201-ugly-number-iii.java",
+          "sha": "6969b94709e3ed46721062d203739e5f9487670f",
+          "lastSyncedAt": "2026-12-01T07:32:58.521Z"
         }
       ]
     },
