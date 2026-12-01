@@ -5,7 +5,7 @@
     "name": "Suffix Array",
     "tagId": "56698"
   },
-  "updatedAt": "2026-11-30T06:11:51.191Z",
+  "updatedAt": "2026-12-01T07:33:01.235Z",
   "problems": [
     {
       "frontendId": "3934",
@@ -23,7 +23,7 @@
           "filename": "3934-smallest-unique-subarray.java",
           "path": "Leetcode-practice/3934-smallest-unique-subarray/3934-smallest-unique-subarray.java",
           "sha": "944219e15b0412d7d834975e8d65692482b8c535",
-          "lastSyncedAt": "2026-11-30T06:11:51.191Z"
+          "lastSyncedAt": "2026-12-01T07:33:01.235Z"
         }
       ]
     }
