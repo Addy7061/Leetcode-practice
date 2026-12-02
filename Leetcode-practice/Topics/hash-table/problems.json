@@ -5,7 +5,7 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-12-01T07:33:51.371Z",
+  "updatedAt": "2026-12-02T06:53:22.584Z",
   "problems": [
     {
       "frontendId": "1357",
@@ -23,7 +23,7 @@
           "filename": "1357-apply-discount-every-n-orders.java",
           "path": "Leetcode-practice/1357-apply-discount-every-n-orders/1357-apply-discount-every-n-orders.java",
           "sha": "7b07ba0b2e36d0d9e49960bfdba2a51ad077ed85",
-          "lastSyncedAt": "2026-12-01T07:32:15.835Z"
+          "lastSyncedAt": "2026-12-02T06:53:22.584Z"
         }
       ]
     },
