@@ -5,7 +5,7 @@
     "name": "Dynamic Programming",
     "tagId": "13"
   },
-  "updatedAt": "2026-12-02T06:55:04.863Z",
+  "updatedAt": "2026-12-02T06:55:22.938Z",
   "problems": [
     {
       "frontendId": "53",
@@ -43,7 +43,7 @@
           "filename": "1524-number-of-sub-arrays-with-odd-sum.java",
           "path": "Leetcode-practice/1524-number-of-sub-arrays-with-odd-sum/1524-number-of-sub-arrays-with-odd-sum.java",
           "sha": "87ab68cc94da6328c668d9fea62881335ca87561",
-          "lastSyncedAt": "2026-11-28T10:39:38.273Z"
+          "lastSyncedAt": "2026-12-02T06:55:22.938Z"
         }
       ]
     },
