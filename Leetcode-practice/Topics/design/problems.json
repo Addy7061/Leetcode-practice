@@ -5,7 +5,7 @@
     "name": "Design",
     "tagId": "25"
   },
-  "updatedAt": "2026-12-01T07:33:33.708Z",
+  "updatedAt": "2026-12-02T06:53:22.584Z",
   "problems": [
     {
       "frontendId": "1352",
@@ -43,7 +43,7 @@
           "filename": "1357-apply-discount-every-n-orders.java",
           "path": "Leetcode-practice/1357-apply-discount-every-n-orders/1357-apply-discount-every-n-orders.java",
           "sha": "7b07ba0b2e36d0d9e49960bfdba2a51ad077ed85",
-          "lastSyncedAt": "2026-12-01T07:32:15.835Z"
+          "lastSyncedAt": "2026-12-02T06:53:22.584Z"
         }
       ]
     },
