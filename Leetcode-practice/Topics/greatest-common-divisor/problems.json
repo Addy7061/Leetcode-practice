@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "topic": {
+    "slug": "greatest-common-divisor",
+    "name": "Greatest Common Divisor",
+    "tagId": "98781"
+  },
+  "updatedAt": "2026-12-02T06:52:59.598Z",
+  "problems": [
+    {
+      "frontendId": "1201",
+      "title": "Ugly Number III",
+      "slug": "ugly-number-iii",
+      "problemName": "1201-ugly-number-iii",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/ugly-number-iii/",
+      "folderPath": "Leetcode-practice/1201-ugly-number-iii/",
+      "readmePath": "Leetcode-practice/1201-ugly-number-iii/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "1201-ugly-number-iii.java",
+          "path": "Leetcode-practice/1201-ugly-number-iii/1201-ugly-number-iii.java",
+          "sha": "6969b94709e3ed46721062d203739e5f9487670f",
+          "lastSyncedAt": "2026-12-02T06:52:59.598Z"
+        }
+      ]
+    }
+  ]
+}
