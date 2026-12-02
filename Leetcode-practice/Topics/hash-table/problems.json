@@ -5,8 +5,28 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-12-02T06:54:50.083Z",
+  "updatedAt": "2026-12-02T06:54:49.977Z",
   "problems": [
+    {
+      "frontendId": "1202",
+      "title": "Smallest String With Swaps",
+      "slug": "smallest-string-with-swaps",
+      "problemName": "1202-smallest-string-with-swaps",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/smallest-string-with-swaps/",
+      "folderPath": "Leetcode-practice/1202-smallest-string-with-swaps/",
+      "readmePath": "Leetcode-practice/1202-smallest-string-with-swaps/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "1202-smallest-string-with-swaps.java",
+          "path": "Leetcode-practice/1202-smallest-string-with-swaps/1202-smallest-string-with-swaps.java",
+          "sha": "5365c60c30b8de4c9c5a3355c28e272c53b46f95",
+          "lastSyncedAt": "2026-12-02T06:54:49.977Z"
+        }
+      ]
+    },
     {
       "frontendId": "1357",
       "title": "Apply Discount Every n Orders",
