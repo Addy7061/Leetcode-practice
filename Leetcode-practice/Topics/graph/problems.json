@@ -5,7 +5,7 @@
     "name": "Graph Theory",
     "tagId": "24"
   },
-  "updatedAt": "2026-12-01T07:32:24.969Z",
+  "updatedAt": "2026-12-02T06:53:31.553Z",
   "problems": [
     {
       "frontendId": "2076",
@@ -23,7 +23,7 @@
           "filename": "2076-process-restricted-friend-requests.java",
           "path": "Leetcode-practice/2076-process-restricted-friend-requests/2076-process-restricted-friend-requests.java",
           "sha": "e6f24bef17cf53bf356e5cf3f2e2fe33acfdcd71",
-          "lastSyncedAt": "2026-12-01T07:32:24.969Z"
+          "lastSyncedAt": "2026-12-02T06:53:31.553Z"
         }
       ]
     },
