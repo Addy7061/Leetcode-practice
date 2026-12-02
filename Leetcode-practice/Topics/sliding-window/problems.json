@@ -5,7 +5,7 @@
     "name": "Sliding Window",
     "tagId": "55821"
   },
-  "updatedAt": "2026-12-01T07:33:19.824Z",
+  "updatedAt": "2026-12-02T06:54:17.826Z",
   "problems": [
     {
       "frontendId": "1888",
@@ -83,7 +83,7 @@
           "filename": "3411-maximum-subarray-with-equal-products.java",
           "path": "Leetcode-practice/3411-maximum-subarray-with-equal-products/3411-maximum-subarray-with-equal-products.java",
           "sha": "9cb0fbd1dfe12b1e2e5044c13bc9194f1b98c7df",
-          "lastSyncedAt": "2026-12-01T07:33:19.824Z"
+          "lastSyncedAt": "2026-12-02T06:54:17.826Z"
         }
       ]
     }
