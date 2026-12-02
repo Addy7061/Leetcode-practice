@@ -5,7 +5,7 @@
     "name": "Rolling Hash",
     "tagId": "56598"
   },
-  "updatedAt": "2026-12-01T07:33:01.235Z",
+  "updatedAt": "2026-12-02T06:54:01.723Z",
   "problems": [
     {
       "frontendId": "3934",
@@ -23,7 +23,7 @@
           "filename": "3934-smallest-unique-subarray.java",
           "path": "Leetcode-practice/3934-smallest-unique-subarray/3934-smallest-unique-subarray.java",
           "sha": "944219e15b0412d7d834975e8d65692482b8c535",
-          "lastSyncedAt": "2026-12-01T07:33:01.235Z"
+          "lastSyncedAt": "2026-12-02T06:54:01.723Z"
         }
       ]
     }
