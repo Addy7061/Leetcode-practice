@@ -5,7 +5,7 @@
     "name": "Number Theory",
     "tagId": "61067"
   },
-  "updatedAt": "2026-12-03T04:15:33.629Z",
+  "updatedAt": "2026-12-03T04:16:51.339Z",
   "problems": [
     {
       "frontendId": "1201",
@@ -63,7 +63,7 @@
           "filename": "3411-maximum-subarray-with-equal-products.java",
           "path": "Leetcode-practice/3411-maximum-subarray-with-equal-products/3411-maximum-subarray-with-equal-products.java",
           "sha": "9cb0fbd1dfe12b1e2e5044c13bc9194f1b98c7df",
-          "lastSyncedAt": "2026-12-02T06:54:17.826Z"
+          "lastSyncedAt": "2026-12-03T04:16:51.339Z"
         }
       ]
     }
