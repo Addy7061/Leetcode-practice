@@ -5,7 +5,7 @@
     "name": "Breadth-First Search",
     "tagId": "22"
   },
-  "updatedAt": "2026-12-02T06:54:49.977Z",
+  "updatedAt": "2026-12-03T04:14:14.220Z",
   "problems": [
     {
       "frontendId": "1202",
@@ -24,6 +24,26 @@
           "path": "Leetcode-practice/1202-smallest-string-with-swaps/1202-smallest-string-with-swaps.java",
           "sha": "5365c60c30b8de4c9c5a3355c28e272c53b46f95",
           "lastSyncedAt": "2026-12-02T06:54:49.977Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1203",
+      "title": "Sort Items by Groups Respecting Dependencies",
+      "slug": "sort-items-by-groups-respecting-dependencies",
+      "problemName": "1203-sort-items-by-groups-respecting-dependencies",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/sort-items-by-groups-respecting-dependencies/",
+      "folderPath": "Leetcode-practice/1203-sort-items-by-groups-respecting-dependencies/",
+      "readmePath": "Leetcode-practice/1203-sort-items-by-groups-respecting-dependencies/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "1203-sort-items-by-groups-respecting-dependencies.java",
+          "path": "Leetcode-practice/1203-sort-items-by-groups-respecting-dependencies/1203-sort-items-by-groups-respecting-dependencies.java",
+          "sha": "ca96f65d5b5fea19543df9d738b31e85baba12c1",
+          "lastSyncedAt": "2026-12-03T04:14:14.220Z"
         }
       ]
     }
