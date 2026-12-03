@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "topic": {
+    "slug": "directed-acyclic-graph",
+    "name": "Directed Acyclic Graph",
+    "tagId": "68864"
+  },
+  "updatedAt": "2026-12-03T04:14:14.220Z",
+  "problems": [
+    {
+      "frontendId": "1203",
+      "title": "Sort Items by Groups Respecting Dependencies",
+      "slug": "sort-items-by-groups-respecting-dependencies",
+      "problemName": "1203-sort-items-by-groups-respecting-dependencies",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/sort-items-by-groups-respecting-dependencies/",
+      "folderPath": "Leetcode-practice/1203-sort-items-by-groups-respecting-dependencies/",
+      "readmePath": "Leetcode-practice/1203-sort-items-by-groups-respecting-dependencies/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "1203-sort-items-by-groups-respecting-dependencies.java",
+          "path": "Leetcode-practice/1203-sort-items-by-groups-respecting-dependencies/1203-sort-items-by-groups-respecting-dependencies.java",
+          "sha": "ca96f65d5b5fea19543df9d738b31e85baba12c1",
+          "lastSyncedAt": "2026-12-03T04:14:14.220Z"
+        }
+      ]
+    }
+  ]
+}
