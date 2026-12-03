@@ -5,7 +5,7 @@
     "name": "Depth-First Search",
     "tagId": "21"
   },
-  "updatedAt": "2026-12-03T04:15:17.653Z",
+  "updatedAt": "2026-12-03T04:17:22.996Z",
   "problems": [
     {
       "frontendId": "94",
@@ -83,7 +83,7 @@
           "filename": "3331-find-subtree-sizes-after-changes.java",
           "path": "Leetcode-practice/3331-find-subtree-sizes-after-changes/3331-find-subtree-sizes-after-changes.java",
           "sha": "7b1d69110c812d393a4e3bdb40c6705497201813",
-          "lastSyncedAt": "2026-12-02T06:54:50.083Z"
+          "lastSyncedAt": "2026-12-03T04:17:22.996Z"
         }
       ]
     }
