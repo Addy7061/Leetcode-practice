@@ -5,7 +5,7 @@
     "name": "Two Pointers",
     "tagId": "9"
   },
-  "updatedAt": "2026-11-28T10:41:35.848Z",
+  "updatedAt": "2026-12-04T07:03:44.045Z",
   "problems": [
     {
       "frontendId": "88",
@@ -84,6 +84,26 @@
           "path": "Leetcode-practice/3643-flip-square-submatrix-vertically/3643-flip-square-submatrix-vertically.java",
           "sha": "58109ca71b334dc07fbe737d886138faec99c79d",
           "lastSyncedAt": "2026-11-19T13:51:58.625Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3884",
+      "title": "First Matching Character From Both Ends",
+      "slug": "first-matching-character-from-both-ends",
+      "problemName": "3884-first-matching-character-from-both-ends",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/first-matching-character-from-both-ends/",
+      "folderPath": "Leetcode-practice/3884-first-matching-character-from-both-ends/",
+      "readmePath": "Leetcode-practice/3884-first-matching-character-from-both-ends/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "3884-first-matching-character-from-both-ends.java",
+          "path": "Leetcode-practice/3884-first-matching-character-from-both-ends/3884-first-matching-character-from-both-ends.java",
+          "sha": "69bfbd57305143a39e3cc955f2bc497713cd8ede",
+          "lastSyncedAt": "2026-12-04T07:03:44.045Z"
         }
       ]
     }
