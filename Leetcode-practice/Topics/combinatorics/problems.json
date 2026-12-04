@@ -5,7 +5,7 @@
     "name": "Combinatorics",
     "tagId": "61056"
   },
-  "updatedAt": "2026-12-03T04:15:33.629Z",
+  "updatedAt": "2026-12-04T07:04:38.573Z",
   "problems": [
     {
       "frontendId": "1201",
@@ -23,7 +23,7 @@
           "filename": "1201-ugly-number-iii.java",
           "path": "Leetcode-practice/1201-ugly-number-iii/1201-ugly-number-iii.java",
           "sha": "6969b94709e3ed46721062d203739e5f9487670f",
-          "lastSyncedAt": "2026-12-03T04:15:33.629Z"
+          "lastSyncedAt": "2026-12-04T07:04:38.573Z"
         }
       ]
     }
