@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-04T07:04:21.579Z",
+  "updatedAt": "2026-12-04T07:04:58.227Z",
   "problems": [
     {
       "frontendId": "4",
@@ -263,7 +263,7 @@
           "filename": "1357-apply-discount-every-n-orders.java",
           "path": "Leetcode-practice/1357-apply-discount-every-n-orders/1357-apply-discount-every-n-orders.java",
           "sha": "7b07ba0b2e36d0d9e49960bfdba2a51ad077ed85",
-          "lastSyncedAt": "2026-12-03T04:15:53.512Z"
+          "lastSyncedAt": "2026-12-04T07:04:58.227Z"
         }
       ]
     },
