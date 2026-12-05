@@ -5,7 +5,7 @@
     "name": "Stack",
     "tagId": "15"
   },
-  "updatedAt": "2026-11-28T10:40:14.511Z",
+  "updatedAt": "2026-12-05T04:16:12.872Z",
   "problems": [
     {
       "frontendId": "94",
@@ -24,6 +24,26 @@
           "path": "Leetcode-practice/0094-binary-tree-inorder-traversal/0094-binary-tree-inorder-traversal.java",
           "sha": "a37c4cb6b2ce746dfc231e6250b5f6dd907cc07f",
           "lastSyncedAt": "2026-11-28T10:40:14.511Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3561",
+      "title": "Resulting String After Adjacent Removals",
+      "slug": "resulting-string-after-adjacent-removals",
+      "problemName": "3561-resulting-string-after-adjacent-removals",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/resulting-string-after-adjacent-removals/",
+      "folderPath": "Leetcode-practice/3561-resulting-string-after-adjacent-removals/",
+      "readmePath": "Leetcode-practice/3561-resulting-string-after-adjacent-removals/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "3561-resulting-string-after-adjacent-removals.java",
+          "path": "Leetcode-practice/3561-resulting-string-after-adjacent-removals/3561-resulting-string-after-adjacent-removals.java",
+          "sha": "7c0e076a92f2ec333ac032592d1dc866933cce79",
+          "lastSyncedAt": "2026-12-05T04:16:12.872Z"
         }
       ]
     }
