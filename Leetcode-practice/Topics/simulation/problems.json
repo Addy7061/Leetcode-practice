@@ -5,7 +5,7 @@
     "name": "Simulation",
     "tagId": "61055"
   },
-  "updatedAt": "2026-12-03T04:16:26.674Z",
+  "updatedAt": "2026-12-05T04:16:12.872Z",
   "problems": [
     {
       "frontendId": "1545",
@@ -84,6 +84,26 @@
           "path": "Leetcode-practice/3360-stone-removal-game/3360-stone-removal-game.java",
           "sha": "c934ad8649ce6588789e09dfe169a57986bd4918",
           "lastSyncedAt": "2026-12-03T04:16:26.674Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3561",
+      "title": "Resulting String After Adjacent Removals",
+      "slug": "resulting-string-after-adjacent-removals",
+      "problemName": "3561-resulting-string-after-adjacent-removals",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/resulting-string-after-adjacent-removals/",
+      "folderPath": "Leetcode-practice/3561-resulting-string-after-adjacent-removals/",
+      "readmePath": "Leetcode-practice/3561-resulting-string-after-adjacent-removals/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "3561-resulting-string-after-adjacent-removals.java",
+          "path": "Leetcode-practice/3561-resulting-string-after-adjacent-removals/3561-resulting-string-after-adjacent-removals.java",
+          "sha": "7c0e076a92f2ec333ac032592d1dc866933cce79",
+          "lastSyncedAt": "2026-12-05T04:16:12.872Z"
         }
       ]
     }
