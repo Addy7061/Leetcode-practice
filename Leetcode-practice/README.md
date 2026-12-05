@@ -5,17 +5,16 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 64 | 25 | 29 | 10 |
+| 65 | 25 | 30 | 10 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 9 days | 12 days | 52 |
+| 10 days | 12 days | 53 |
 
 | Date | Problems |
 | --- | ---: |
-| 2026-11-20 | 1 |
 | 2026-11-21 | 1 |
 | 2026-11-22 | 1 |
 | 2026-11-23 | 1 |
@@ -29,19 +28,20 @@ Contains topicwise list of solved problems.
 | 2026-12-02 | 1 |
 | 2026-12-03 | 1 |
 | 2026-12-04 | 1 |
+| 2026-12-05 | 1 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 40 | 63% |
-| String | 17 | 27% |
+| Array | 40 | 62% |
+| String | 18 | 28% |
 | Matrix | 15 | 23% |
-| Sorting | 12 | 19% |
+| Sorting | 12 | 18% |
 | Binary Search | 11 | 17% |
-| Greedy | 10 | 16% |
-| Math | 10 | 16% |
-| Prefix Sum | 10 | 16% |
+| Greedy | 10 | 15% |
+| Math | 10 | 15% |
+| Prefix Sum | 10 | 15% |
 | Dynamic Programming | 9 | 14% |
 | Hash Table | 9 | 14% |
 
@@ -86,11 +86,11 @@ Contains topicwise list of solved problems.
 | [Recursion](Topics/recursion/) | 1 |
 | [Rolling Hash](Topics/rolling-hash/) | 1 |
 | [Segment Tree](Topics/segment-tree/) | 1 |
-| [Simulation](Topics/simulation/) | 4 |
+| [Simulation](Topics/simulation/) | 5 |
 | [Sliding Window](Topics/sliding-window/) | 4 |
 | [Sorting](Topics/sorting/) | 13 |
-| [Stack](Topics/stack/) | 1 |
-| [String](Topics/string/) | 18 |
+| [Stack](Topics/stack/) | 2 |
+| [String](Topics/string/) | 19 |
 | [String Matching](Topics/string-matching/) | 1 |
 | [Suffix Array](Topics/suffix-array/) | 1 |
 | [Topological Sort](Topics/topological-sort/) | 1 |
