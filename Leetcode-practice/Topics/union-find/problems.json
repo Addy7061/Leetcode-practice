@@ -5,7 +5,7 @@
     "name": "Union-Find",
     "tagId": "23"
   },
-  "updatedAt": "2026-12-04T07:05:07.162Z",
+  "updatedAt": "2026-12-06T04:22:14.789Z",
   "problems": [
     {
       "frontendId": "1202",
@@ -23,7 +23,7 @@
           "filename": "1202-smallest-string-with-swaps.java",
           "path": "Leetcode-practice/1202-smallest-string-with-swaps/1202-smallest-string-with-swaps.java",
           "sha": "5365c60c30b8de4c9c5a3355c28e272c53b46f95",
-          "lastSyncedAt": "2026-12-04T07:04:21.579Z"
+          "lastSyncedAt": "2026-12-06T04:22:14.789Z"
         }
       ]
     },
