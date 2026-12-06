@@ -5,7 +5,7 @@
     "name": "Graph Theory",
     "tagId": "24"
   },
-  "updatedAt": "2026-12-06T04:21:55.046Z",
+  "updatedAt": "2026-12-06T04:22:32.282Z",
   "problems": [
     {
       "frontendId": "1203",
@@ -44,6 +44,26 @@
           "path": "Leetcode-practice/2076-process-restricted-friend-requests/2076-process-restricted-friend-requests.java",
           "sha": "e6f24bef17cf53bf356e5cf3f2e2fe33acfdcd71",
           "lastSyncedAt": "2026-12-04T07:05:07.162Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2097",
+      "title": "Valid Arrangement of Pairs",
+      "slug": "valid-arrangement-of-pairs",
+      "problemName": "2097-valid-arrangement-of-pairs",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/valid-arrangement-of-pairs/",
+      "folderPath": "Leetcode-practice/2097-valid-arrangement-of-pairs/",
+      "readmePath": "Leetcode-practice/2097-valid-arrangement-of-pairs/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "2097-valid-arrangement-of-pairs.java",
+          "path": "Leetcode-practice/2097-valid-arrangement-of-pairs/2097-valid-arrangement-of-pairs.java",
+          "sha": "2ee863bbd4b00453b099513f4cfab0c86fc1762f",
+          "lastSyncedAt": "2026-12-06T04:22:32.282Z"
         }
       ]
     },
