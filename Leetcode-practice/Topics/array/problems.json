@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-08T08:33:01.849Z",
+  "updatedAt": "2026-12-08T08:33:34.803Z",
   "problems": [
     {
       "frontendId": "4",
@@ -483,7 +483,7 @@
           "filename": "2256-minimum-average-difference.java",
           "path": "Leetcode-practice/2256-minimum-average-difference/2256-minimum-average-difference.java",
           "sha": "8ad411b330a80f045af21d4f4a18c99f9a3f4810",
-          "lastSyncedAt": "2026-12-08T08:33:01.849Z"
+          "lastSyncedAt": "2026-12-08T08:33:34.803Z"
         }
       ]
     },
