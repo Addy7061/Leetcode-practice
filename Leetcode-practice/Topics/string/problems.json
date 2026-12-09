@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-07T04:28:41.072Z",
+  "updatedAt": "2026-12-09T07:52:18.026Z",
   "problems": [
     {
       "frontendId": "1202",
@@ -224,6 +224,26 @@
           "path": "Leetcode-practice/2243-calculate-digit-sum-of-a-string/2243-calculate-digit-sum-of-a-string.java",
           "sha": "01abb2e444f120ae7ce031ef2dc24a9e4586f92c",
           "lastSyncedAt": "2026-11-28T10:40:08.978Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2301",
+      "title": "Match Substring After Replacement",
+      "slug": "match-substring-after-replacement",
+      "problemName": "2301-match-substring-after-replacement",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/match-substring-after-replacement/",
+      "folderPath": "Leetcode-practice/2301-match-substring-after-replacement/",
+      "readmePath": "Leetcode-practice/2301-match-substring-after-replacement/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "2301-match-substring-after-replacement.java",
+          "path": "Leetcode-practice/2301-match-substring-after-replacement/2301-match-substring-after-replacement.java",
+          "sha": "f85f8c42a47a16eaab012b5acbeac6d2d2d06c5b",
+          "lastSyncedAt": "2026-12-09T07:52:18.026Z"
         }
       ]
     },
