@@ -5,19 +5,16 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 67 | 25 | 32 | 10 |
+| 70 | 25 | 34 | 11 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 12 days | 12 days | 55 |
+| 15 days | 15 days | 58 |
 
 | Date | Problems |
 | --- | ---: |
-| 2026-11-23 | 1 |
-| 2026-11-24 | 1 |
-| 2026-11-26 | 1 |
 | 2026-11-27 | 1 |
 | 2026-11-28 | 1 |
 | 2026-11-29 | 1 |
@@ -29,27 +26,30 @@ Contains topicwise list of solved problems.
 | 2026-12-05 | 1 |
 | 2026-12-06 | 1 |
 | 2026-12-07 | 1 |
+| 2026-12-08 | 1 |
+| 2026-12-09 | 1 |
+| 2026-12-10 | 1 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 41 | 61% |
-| String | 19 | 28% |
-| Matrix | 15 | 22% |
-| Sorting | 12 | 18% |
+| Array | 44 | 63% |
+| String | 20 | 29% |
+| Matrix | 15 | 21% |
+| Sorting | 12 | 17% |
 | Binary Search | 11 | 16% |
 | Greedy | 11 | 16% |
-| Dynamic Programming | 10 | 15% |
-| Math | 10 | 15% |
-| Prefix Sum | 10 | 15% |
-| Hash Table | 9 | 13% |
+| Hash Table | 11 | 16% |
+| Prefix Sum | 11 | 16% |
+| Dynamic Programming | 10 | 14% |
+| Math | 10 | 14% |
 
 ## Topics
 
 | Topic | Problems |
 | --- | ---: |
-| [Array](Topics/array/) | 44 |
+| [Array](Topics/array/) | 47 |
 | [Backtracking](Topics/backtracking/) | 3 |
 | [Binary Search](Topics/binary-search/) | 12 |
 | [Binary Tree](Topics/binary-tree/) | 1 |
@@ -73,7 +73,7 @@ Contains topicwise list of solved problems.
 | [Greatest Common Divisor](Topics/greatest-common-divisor/) | 1 |
 | [Greedy](Topics/greedy/) | 11 |
 | [Hash Function](Topics/hash-function/) | 1 |
-| [Hash Table](Topics/hash-table/) | 10 |
+| [Hash Table](Topics/hash-table/) | 12 |
 | [Heap (Priority Queue)](Topics/heap-priority-queue/) | 5 |
 | [Inclusion-Exclusion Principle](Topics/inclusion-exclusion-principle/) | 1 |
 | [Least Common Multiple](Topics/least-common-multiple/) | 1 |
@@ -82,19 +82,19 @@ Contains topicwise list of solved problems.
 | [Merge Sort](Topics/merge-sort/) | 1 |
 | [Minimum Spanning Tree](Topics/minimum-spanning-tree/) | 1 |
 | [Number Theory](Topics/number-theory/) | 3 |
-| [Prefix Sum](Topics/prefix-sum/) | 11 |
+| [Prefix Sum](Topics/prefix-sum/) | 12 |
 | [Quickselect](Topics/quickselect/) | 1 |
 | [Radix Sort](Topics/radix-sort/) | 1 |
 | [Recursion](Topics/recursion/) | 1 |
 | [Rolling Hash](Topics/rolling-hash/) | 1 |
 | [Segment Tree](Topics/segment-tree/) | 1 |
 | [Semi-Eulerian Graph](Topics/semi-eulerian-graph/) | 1 |
-| [Simulation](Topics/simulation/) | 5 |
+| [Simulation](Topics/simulation/) | 6 |
 | [Sliding Window](Topics/sliding-window/) | 4 |
 | [Sorting](Topics/sorting/) | 13 |
 | [Stack](Topics/stack/) | 2 |
-| [String](Topics/string/) | 20 |
-| [String Matching](Topics/string-matching/) | 1 |
+| [String](Topics/string/) | 21 |
+| [String Matching](Topics/string-matching/) | 2 |
 | [Suffix Array](Topics/suffix-array/) | 1 |
 | [Topological Sort](Topics/topological-sort/) | 1 |
 | [Tree](Topics/tree/) | 2 |
