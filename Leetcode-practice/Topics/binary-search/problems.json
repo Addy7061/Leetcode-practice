@@ -5,7 +5,7 @@
     "name": "Binary Search",
     "tagId": "11"
   },
-  "updatedAt": "2026-12-06T04:22:40.229Z",
+  "updatedAt": "2026-12-11T08:19:51.586Z",
   "problems": [
     {
       "frontendId": "4",
@@ -143,7 +143,7 @@
           "filename": "1201-ugly-number-iii.java",
           "path": "Leetcode-practice/1201-ugly-number-iii/1201-ugly-number-iii.java",
           "sha": "6969b94709e3ed46721062d203739e5f9487670f",
-          "lastSyncedAt": "2026-12-06T04:22:40.229Z"
+          "lastSyncedAt": "2026-12-11T08:19:51.586Z"
         }
       ]
     },
