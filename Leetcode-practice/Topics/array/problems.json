@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-11T08:18:38.990Z",
+  "updatedAt": "2026-12-11T08:19:32.639Z",
   "problems": [
     {
       "frontendId": "4",
@@ -223,7 +223,7 @@
           "filename": "1202-smallest-string-with-swaps.java",
           "path": "Leetcode-practice/1202-smallest-string-with-swaps/1202-smallest-string-with-swaps.java",
           "sha": "5365c60c30b8de4c9c5a3355c28e272c53b46f95",
-          "lastSyncedAt": "2026-12-06T04:22:14.789Z"
+          "lastSyncedAt": "2026-12-11T08:19:32.639Z"
         }
       ]
     },
