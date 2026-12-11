@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-11T08:18:00.976Z",
+  "updatedAt": "2026-12-11T08:18:11.761Z",
   "problems": [
     {
       "frontendId": "4",
@@ -523,7 +523,7 @@
           "filename": "2301-match-substring-after-replacement.java",
           "path": "Leetcode-practice/2301-match-substring-after-replacement/2301-match-substring-after-replacement.java",
           "sha": "f85f8c42a47a16eaab012b5acbeac6d2d2d06c5b",
-          "lastSyncedAt": "2026-12-09T07:52:46.796Z"
+          "lastSyncedAt": "2026-12-11T08:18:11.761Z"
         }
       ]
     },
