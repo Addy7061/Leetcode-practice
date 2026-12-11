@@ -5,7 +5,7 @@
     "name": "Two Pointers",
     "tagId": "9"
   },
-  "updatedAt": "2026-12-06T04:21:48.070Z",
+  "updatedAt": "2026-12-11T08:18:51.324Z",
   "problems": [
     {
       "frontendId": "88",
@@ -104,6 +104,26 @@
           "path": "Leetcode-practice/3884-first-matching-character-from-both-ends/3884-first-matching-character-from-both-ends.java",
           "sha": "69bfbd57305143a39e3cc955f2bc497713cd8ede",
           "lastSyncedAt": "2026-12-06T04:21:48.070Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3983",
+      "title": "Subsequence After One Replacement",
+      "slug": "subsequence-after-one-replacement",
+      "problemName": "3983-subsequence-after-one-replacement",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/subsequence-after-one-replacement/",
+      "folderPath": "Leetcode-practice/3983-subsequence-after-one-replacement/",
+      "readmePath": "Leetcode-practice/3983-subsequence-after-one-replacement/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "3983-subsequence-after-one-replacement.java",
+          "path": "Leetcode-practice/3983-subsequence-after-one-replacement/3983-subsequence-after-one-replacement.java",
+          "sha": "a4884e2d82b1e996609ccffb0d7121a3b967c76b",
+          "lastSyncedAt": "2026-12-11T08:18:51.324Z"
         }
       ]
     }
