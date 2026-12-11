@@ -5,7 +5,7 @@
     "name": "Dynamic Programming",
     "tagId": "13"
   },
-  "updatedAt": "2026-12-09T07:53:00.849Z",
+  "updatedAt": "2026-12-11T08:18:30.500Z",
   "problems": [
     {
       "frontendId": "53",
@@ -103,7 +103,7 @@
           "filename": "2086-minimum-number-of-food-buckets-to-feed-the-hamsters.java",
           "path": "Leetcode-practice/2086-minimum-number-of-food-buckets-to-feed-the-hamsters/2086-minimum-number-of-food-buckets-to-feed-the-hamsters.java",
           "sha": "274745819166e8582ed2d03d50a46089c3a49103",
-          "lastSyncedAt": "2026-12-09T07:53:00.849Z"
+          "lastSyncedAt": "2026-12-11T08:18:30.500Z"
         }
       ]
     },
