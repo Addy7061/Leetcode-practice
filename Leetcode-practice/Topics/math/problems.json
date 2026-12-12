@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-12-11T08:19:51.586Z",
+  "updatedAt": "2026-12-12T11:36:12.854Z",
   "problems": [
     {
       "frontendId": "89",
@@ -224,6 +224,26 @@
           "path": "Leetcode-practice/3411-maximum-subarray-with-equal-products/3411-maximum-subarray-with-equal-products.java",
           "sha": "9cb0fbd1dfe12b1e2e5044c13bc9194f1b98c7df",
           "lastSyncedAt": "2026-12-03T04:16:51.339Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3732",
+      "title": "Maximum Product of Three Elements After One Replacement",
+      "slug": "maximum-product-of-three-elements-after-one-replacement",
+      "problemName": "3732-maximum-product-of-three-elements-after-one-replacement",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/maximum-product-of-three-elements-after-one-replacement/",
+      "folderPath": "Leetcode-practice/3732-maximum-product-of-three-elements-after-one-replacement/",
+      "readmePath": "Leetcode-practice/3732-maximum-product-of-three-elements-after-one-replacement/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "3732-maximum-product-of-three-elements-after-one-replacement.java",
+          "path": "Leetcode-practice/3732-maximum-product-of-three-elements-after-one-replacement/3732-maximum-product-of-three-elements-after-one-replacement.java",
+          "sha": "4a33030b869f9ae4593ff8e0358d491868a02696",
+          "lastSyncedAt": "2026-12-12T11:36:12.854Z"
         }
       ]
     },
