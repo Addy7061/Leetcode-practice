@@ -5,7 +5,7 @@
     "name": "Sorting",
     "tagId": "61049"
   },
-  "updatedAt": "2026-12-12T11:36:12.854Z",
+  "updatedAt": "2026-12-12T11:36:37.790Z",
   "problems": [
     {
       "frontendId": "88",
@@ -263,7 +263,7 @@
           "filename": "3732-maximum-product-of-three-elements-after-one-replacement.java",
           "path": "Leetcode-practice/3732-maximum-product-of-three-elements-after-one-replacement/3732-maximum-product-of-three-elements-after-one-replacement.java",
           "sha": "4a33030b869f9ae4593ff8e0358d491868a02696",
-          "lastSyncedAt": "2026-12-12T11:36:12.854Z"
+          "lastSyncedAt": "2026-12-12T11:36:37.790Z"
         }
       ]
     },
