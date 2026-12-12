@@ -5,7 +5,7 @@
     "name": "Two Pointers",
     "tagId": "9"
   },
-  "updatedAt": "2026-12-11T08:19:11.949Z",
+  "updatedAt": "2026-12-12T11:36:45.681Z",
   "problems": [
     {
       "frontendId": "88",
@@ -123,7 +123,7 @@
           "filename": "3983-subsequence-after-one-replacement.java",
           "path": "Leetcode-practice/3983-subsequence-after-one-replacement/3983-subsequence-after-one-replacement.java",
           "sha": "a4884e2d82b1e996609ccffb0d7121a3b967c76b",
-          "lastSyncedAt": "2026-12-11T08:18:51.324Z"
+          "lastSyncedAt": "2026-12-12T11:36:45.681Z"
         }
       ]
     }
