@@ -5,7 +5,7 @@
     "name": "Matrix",
     "tagId": "61053"
   },
-  "updatedAt": "2026-11-28T10:41:54.620Z",
+  "updatedAt": "2026-12-14T08:05:00.371Z",
   "problems": [
     {
       "frontendId": "74",
@@ -144,6 +144,26 @@
           "path": "Leetcode-practice/1886-determine-whether-matrix-can-be-obtained-by-rotation/1886-determine-whether-matrix-can-be-obtained-by-rotation.java",
           "sha": "3779b6ddc170ecba2cef00c530c24c7cee2197b1",
           "lastSyncedAt": "2026-11-16T14:59:03.413Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2088",
+      "title": "Count Fertile Pyramids in a Land",
+      "slug": "count-fertile-pyramids-in-a-land",
+      "problemName": "2088-count-fertile-pyramids-in-a-land",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/count-fertile-pyramids-in-a-land/",
+      "folderPath": "Leetcode-practice/2088-count-fertile-pyramids-in-a-land/",
+      "readmePath": "Leetcode-practice/2088-count-fertile-pyramids-in-a-land/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "2088-count-fertile-pyramids-in-a-land.java",
+          "path": "Leetcode-practice/2088-count-fertile-pyramids-in-a-land/2088-count-fertile-pyramids-in-a-land.java",
+          "sha": "70246edcdc2703d18cfb6c5ac26c28794f99bd65",
+          "lastSyncedAt": "2026-12-14T08:05:00.371Z"
         }
       ]
     },
