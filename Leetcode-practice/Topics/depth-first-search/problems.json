@@ -5,7 +5,7 @@
     "name": "Depth-First Search",
     "tagId": "21"
   },
-  "updatedAt": "2026-12-11T08:19:32.639Z",
+  "updatedAt": "2026-12-15T14:06:35.633Z",
   "problems": [
     {
       "frontendId": "94",
@@ -64,6 +64,26 @@
           "path": "Leetcode-practice/1203-sort-items-by-groups-respecting-dependencies/1203-sort-items-by-groups-respecting-dependencies.java",
           "sha": "ca96f65d5b5fea19543df9d738b31e85baba12c1",
           "lastSyncedAt": "2026-12-11T08:19:18.777Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1992",
+      "title": "Find All Groups of Farmland",
+      "slug": "find-all-groups-of-farmland",
+      "problemName": "1992-find-all-groups-of-farmland",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/find-all-groups-of-farmland/",
+      "folderPath": "Leetcode-practice/1992-find-all-groups-of-farmland/",
+      "readmePath": "Leetcode-practice/1992-find-all-groups-of-farmland/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "1992-find-all-groups-of-farmland.java",
+          "path": "Leetcode-practice/1992-find-all-groups-of-farmland/1992-find-all-groups-of-farmland.java",
+          "sha": "f8ce57f9dd32f1144437bbe860c59ba201f6f854",
+          "lastSyncedAt": "2026-12-15T14:06:35.633Z"
         }
       ]
     },
