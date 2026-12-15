@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-14T08:05:58.732Z",
+  "updatedAt": "2026-12-15T14:06:35.633Z",
   "problems": [
     {
       "frontendId": "4",
@@ -444,6 +444,26 @@
           "path": "Leetcode-practice/1980-find-unique-binary-string/1980-find-unique-binary-string.java",
           "sha": "ee343a924900fc4d3e4157527e83ae344ac4cce2",
           "lastSyncedAt": "2026-11-19T13:54:23.602Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1992",
+      "title": "Find All Groups of Farmland",
+      "slug": "find-all-groups-of-farmland",
+      "problemName": "1992-find-all-groups-of-farmland",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/find-all-groups-of-farmland/",
+      "folderPath": "Leetcode-practice/1992-find-all-groups-of-farmland/",
+      "readmePath": "Leetcode-practice/1992-find-all-groups-of-farmland/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "1992-find-all-groups-of-farmland.java",
+          "path": "Leetcode-practice/1992-find-all-groups-of-farmland/1992-find-all-groups-of-farmland.java",
+          "sha": "f8ce57f9dd32f1144437bbe860c59ba201f6f854",
+          "lastSyncedAt": "2026-12-15T14:06:35.633Z"
         }
       ]
     },
