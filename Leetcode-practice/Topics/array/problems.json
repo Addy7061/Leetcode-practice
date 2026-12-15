@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-15T14:06:57.999Z",
+  "updatedAt": "2026-12-15T14:07:06.265Z",
   "problems": [
     {
       "frontendId": "4",
@@ -483,7 +483,7 @@
           "filename": "2088-count-fertile-pyramids-in-a-land.java",
           "path": "Leetcode-practice/2088-count-fertile-pyramids-in-a-land/2088-count-fertile-pyramids-in-a-land.java",
           "sha": "70246edcdc2703d18cfb6c5ac26c28794f99bd65",
-          "lastSyncedAt": "2026-12-14T08:05:29.990Z"
+          "lastSyncedAt": "2026-12-15T14:07:06.265Z"
         }
       ]
     },
