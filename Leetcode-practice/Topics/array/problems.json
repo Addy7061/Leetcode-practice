@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-16T04:55:52.621Z",
+  "updatedAt": "2026-12-17T10:13:11.676Z",
   "problems": [
     {
       "frontendId": "4",
@@ -964,6 +964,26 @@
           "path": "Leetcode-practice/3761-minimum-absolute-distance-between-mirror-pairs/3761-minimum-absolute-distance-between-mirror-pairs.java",
           "sha": "fd30b2bc61446bafbfdd0008db4eb5643572488c",
           "lastSyncedAt": "2026-11-20T07:17:52.723Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3872",
+      "title": "Longest Arithmetic Sequence After Changing At Most One Element",
+      "slug": "longest-arithmetic-sequence-after-changing-at-most-one-element",
+      "problemName": "3872-longest-arithmetic-sequence-after-changing-at-most-one-element",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/longest-arithmetic-sequence-after-changing-at-most-one-element/",
+      "folderPath": "Leetcode-practice/3872-longest-arithmetic-sequence-after-changing-at-most-one-element/",
+      "readmePath": "Leetcode-practice/3872-longest-arithmetic-sequence-after-changing-at-most-one-element/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "3872-longest-arithmetic-sequence-after-changing-at-most-one-element.java",
+          "path": "Leetcode-practice/3872-longest-arithmetic-sequence-after-changing-at-most-one-element/3872-longest-arithmetic-sequence-after-changing-at-most-one-element.java",
+          "sha": "bd4ab92477bce6f6af15f79e0373562fa9f9cc3c",
+          "lastSyncedAt": "2026-12-17T10:13:11.676Z"
         }
       ]
     },
