@@ -5,18 +5,16 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 76 | 26 | 38 | 12 |
+| 78 | 26 | 39 | 13 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 21 days | 21 days | 64 |
+| 23 days | 23 days | 66 |
 
 | Date | Problems |
 | --- | ---: |
-| 2026-12-03 | 1 |
-| 2026-12-04 | 1 |
 | 2026-12-05 | 1 |
 | 2026-12-06 | 1 |
 | 2026-12-07 | 1 |
@@ -29,27 +27,29 @@ Contains topicwise list of solved problems.
 | 2026-12-14 | 1 |
 | 2026-12-15 | 1 |
 | 2026-12-16 | 1 |
+| 2026-12-17 | 1 |
+| 2026-12-18 | 1 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 48 | 63% |
-| String | 22 | 29% |
+| Array | 50 | 64% |
+| String | 22 | 28% |
 | Matrix | 17 | 22% |
+| Dynamic Programming | 13 | 17% |
 | Sorting | 13 | 17% |
-| Dynamic Programming | 12 | 16% |
-| Greedy | 12 | 16% |
+| Greedy | 12 | 15% |
+| Prefix Sum | 12 | 15% |
 | Binary Search | 11 | 14% |
 | Hash Table | 11 | 14% |
 | Math | 11 | 14% |
-| Prefix Sum | 11 | 14% |
 
 ## Topics
 
 | Topic | Problems |
 | --- | ---: |
-| [Array](Topics/array/) | 51 |
+| [Array](Topics/array/) | 53 |
 | [Backtracking](Topics/backtracking/) | 3 |
 | [Binary Search](Topics/binary-search/) | 12 |
 | [Binary Tree](Topics/binary-tree/) | 1 |
@@ -63,8 +63,8 @@ Contains topicwise list of solved problems.
 | [Design](Topics/design/) | 3 |
 | [Directed Acyclic Graph](Topics/directed-acyclic-graph/) | 1 |
 | [Divide and Conquer](Topics/divide-and-conquer/) | 4 |
-| [Dynamic Programming](Topics/dynamic-programming/) | 13 |
-| [Enumeration](Topics/enumeration/) | 3 |
+| [Dynamic Programming](Topics/dynamic-programming/) | 14 |
+| [Enumeration](Topics/enumeration/) | 4 |
 | [Euclidean Algorithm](Topics/euclidean-algorithm/) | 1 |
 | [Eulerian Circuit](Topics/eulerian-circuit/) | 1 |
 | [Eulerian Path](Topics/eulerian-path/) | 1 |
@@ -77,12 +77,13 @@ Contains topicwise list of solved problems.
 | [Heap (Priority Queue)](Topics/heap-priority-queue/) | 5 |
 | [Inclusion-Exclusion Principle](Topics/inclusion-exclusion-principle/) | 1 |
 | [Least Common Multiple](Topics/least-common-multiple/) | 1 |
+| [Li Chao Tree](Topics/li-chao-tree/) | 1 |
 | [Math](Topics/math/) | 13 |
 | [Matrix](Topics/matrix/) | 18 |
 | [Merge Sort](Topics/merge-sort/) | 1 |
 | [Minimum Spanning Tree](Topics/minimum-spanning-tree/) | 1 |
 | [Number Theory](Topics/number-theory/) | 3 |
-| [Prefix Sum](Topics/prefix-sum/) | 12 |
+| [Prefix Sum](Topics/prefix-sum/) | 13 |
 | [Quickselect](Topics/quickselect/) | 1 |
 | [Radix Sort](Topics/radix-sort/) | 1 |
 | [Recursion](Topics/recursion/) | 1 |
