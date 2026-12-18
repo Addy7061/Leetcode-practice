@@ -5,7 +5,7 @@
     "name": "Dynamic Programming",
     "tagId": "13"
   },
-  "updatedAt": "2026-12-16T04:55:47.380Z",
+  "updatedAt": "2026-12-18T05:52:52.533Z",
   "problems": [
     {
       "frontendId": "53",
@@ -224,6 +224,26 @@
           "path": "Leetcode-practice/3130-find-all-possible-stable-binary-arrays-ii/3130-find-all-possible-stable-binary-arrays-ii.java",
           "sha": "f49333e245629f94c4b315c67591467a61b77c02",
           "lastSyncedAt": "2026-11-19T13:54:02.688Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3500",
+      "title": "Minimum Cost to Divide Array Into Subarrays",
+      "slug": "minimum-cost-to-divide-array-into-subarrays",
+      "problemName": "3500-minimum-cost-to-divide-array-into-subarrays",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/minimum-cost-to-divide-array-into-subarrays/",
+      "folderPath": "Leetcode-practice/3500-minimum-cost-to-divide-array-into-subarrays/",
+      "readmePath": "Leetcode-practice/3500-minimum-cost-to-divide-array-into-subarrays/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "3500-minimum-cost-to-divide-array-into-subarrays.java",
+          "path": "Leetcode-practice/3500-minimum-cost-to-divide-array-into-subarrays/3500-minimum-cost-to-divide-array-into-subarrays.java",
+          "sha": "d3a613f8b7c9ce07e77221cd4beffa4ecc2fc44f",
+          "lastSyncedAt": "2026-12-18T05:52:52.533Z"
         }
       ]
     },
