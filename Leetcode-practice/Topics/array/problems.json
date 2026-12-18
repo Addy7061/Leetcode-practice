@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-18T05:52:52.533Z",
+  "updatedAt": "2026-12-18T05:54:09.437Z",
   "problems": [
     {
       "frontendId": "4",
@@ -843,7 +843,7 @@
           "filename": "3500-minimum-cost-to-divide-array-into-subarrays.java",
           "path": "Leetcode-practice/3500-minimum-cost-to-divide-array-into-subarrays/3500-minimum-cost-to-divide-array-into-subarrays.java",
           "sha": "d3a613f8b7c9ce07e77221cd4beffa4ecc2fc44f",
-          "lastSyncedAt": "2026-12-18T05:52:52.533Z"
+          "lastSyncedAt": "2026-12-18T05:54:09.437Z"
         }
       ]
     },
