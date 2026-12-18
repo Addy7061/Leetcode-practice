@@ -5,7 +5,7 @@
     "name": "Prefix Sum",
     "tagId": "61068"
   },
-  "updatedAt": "2026-12-11T08:18:23.893Z",
+  "updatedAt": "2026-12-18T05:52:52.533Z",
   "problems": [
     {
       "frontendId": "1352",
@@ -204,6 +204,26 @@
           "path": "Leetcode-practice/3364-minimum-positive-sum-subarray/3364-minimum-positive-sum-subarray.java",
           "sha": "4825b2bba66a51e690b028855d3d67d1c12fbe54",
           "lastSyncedAt": "2026-12-03T04:17:47.364Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3500",
+      "title": "Minimum Cost to Divide Array Into Subarrays",
+      "slug": "minimum-cost-to-divide-array-into-subarrays",
+      "problemName": "3500-minimum-cost-to-divide-array-into-subarrays",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/minimum-cost-to-divide-array-into-subarrays/",
+      "folderPath": "Leetcode-practice/3500-minimum-cost-to-divide-array-into-subarrays/",
+      "readmePath": "Leetcode-practice/3500-minimum-cost-to-divide-array-into-subarrays/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "3500-minimum-cost-to-divide-array-into-subarrays.java",
+          "path": "Leetcode-practice/3500-minimum-cost-to-divide-array-into-subarrays/3500-minimum-cost-to-divide-array-into-subarrays.java",
+          "sha": "d3a613f8b7c9ce07e77221cd4beffa4ecc2fc44f",
+          "lastSyncedAt": "2026-12-18T05:52:52.533Z"
         }
       ]
     },
