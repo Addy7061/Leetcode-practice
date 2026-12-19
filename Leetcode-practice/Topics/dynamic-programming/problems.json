@@ -5,7 +5,7 @@
     "name": "Dynamic Programming",
     "tagId": "13"
   },
-  "updatedAt": "2026-12-18T05:54:09.437Z",
+  "updatedAt": "2026-12-19T06:33:32.143Z",
   "problems": [
     {
       "frontendId": "53",
@@ -243,7 +243,7 @@
           "filename": "3500-minimum-cost-to-divide-array-into-subarrays.java",
           "path": "Leetcode-practice/3500-minimum-cost-to-divide-array-into-subarrays/3500-minimum-cost-to-divide-array-into-subarrays.java",
           "sha": "d3a613f8b7c9ce07e77221cd4beffa4ecc2fc44f",
-          "lastSyncedAt": "2026-12-18T05:54:09.437Z"
+          "lastSyncedAt": "2026-12-19T06:33:32.143Z"
         }
       ]
     },
