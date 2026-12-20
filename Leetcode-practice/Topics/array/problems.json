@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-19T06:34:24.030Z",
+  "updatedAt": "2026-12-20T07:28:09.021Z",
   "problems": [
     {
       "frontendId": "4",
@@ -504,6 +504,26 @@
           "path": "Leetcode-practice/2097-valid-arrangement-of-pairs/2097-valid-arrangement-of-pairs.java",
           "sha": "2ee863bbd4b00453b099513f4cfab0c86fc1762f",
           "lastSyncedAt": "2026-12-11T08:18:38.990Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2104",
+      "title": "Sum of Subarray Ranges",
+      "slug": "sum-of-subarray-ranges",
+      "problemName": "2104-sum-of-subarray-ranges",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/sum-of-subarray-ranges/",
+      "folderPath": "Leetcode-practice/2104-sum-of-subarray-ranges/",
+      "readmePath": "Leetcode-practice/2104-sum-of-subarray-ranges/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "2104-sum-of-subarray-ranges.java",
+          "path": "Leetcode-practice/2104-sum-of-subarray-ranges/2104-sum-of-subarray-ranges.java",
+          "sha": "aff7e5ce3e4e74b4502ff032fce84d2ba997435b",
+          "lastSyncedAt": "2026-12-20T07:28:09.021Z"
         }
       ]
     },
