@@ -5,7 +5,7 @@
     "name": "Stack",
     "tagId": "15"
   },
-  "updatedAt": "2026-12-11T08:19:01.518Z",
+  "updatedAt": "2026-12-20T07:28:09.021Z",
   "problems": [
     {
       "frontendId": "94",
@@ -24,6 +24,26 @@
           "path": "Leetcode-practice/0094-binary-tree-inorder-traversal/0094-binary-tree-inorder-traversal.java",
           "sha": "a37c4cb6b2ce746dfc231e6250b5f6dd907cc07f",
           "lastSyncedAt": "2026-11-28T10:40:14.511Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2104",
+      "title": "Sum of Subarray Ranges",
+      "slug": "sum-of-subarray-ranges",
+      "problemName": "2104-sum-of-subarray-ranges",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/sum-of-subarray-ranges/",
+      "folderPath": "Leetcode-practice/2104-sum-of-subarray-ranges/",
+      "readmePath": "Leetcode-practice/2104-sum-of-subarray-ranges/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "2104-sum-of-subarray-ranges.java",
+          "path": "Leetcode-practice/2104-sum-of-subarray-ranges/2104-sum-of-subarray-ranges.java",
+          "sha": "aff7e5ce3e4e74b4502ff032fce84d2ba997435b",
+          "lastSyncedAt": "2026-12-20T07:28:09.021Z"
         }
       ]
     },
