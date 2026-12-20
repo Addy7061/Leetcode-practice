@@ -5,17 +5,16 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 78 | 26 | 39 | 13 |
+| 79 | 26 | 40 | 13 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 23 days | 23 days | 66 |
+| 1 days | 23 days | 67 |
 
 | Date | Problems |
 | --- | ---: |
-| 2026-12-05 | 1 |
 | 2026-12-06 | 1 |
 | 2026-12-07 | 1 |
 | 2026-12-08 | 1 |
@@ -29,16 +28,17 @@ Contains topicwise list of solved problems.
 | 2026-12-16 | 1 |
 | 2026-12-17 | 1 |
 | 2026-12-18 | 1 |
+| 2026-12-20 | 1 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 50 | 64% |
+| Array | 51 | 65% |
 | String | 22 | 28% |
 | Matrix | 17 | 22% |
-| Dynamic Programming | 13 | 17% |
-| Sorting | 13 | 17% |
+| Dynamic Programming | 13 | 16% |
+| Sorting | 13 | 16% |
 | Greedy | 12 | 15% |
 | Prefix Sum | 12 | 15% |
 | Binary Search | 11 | 14% |
@@ -49,7 +49,7 @@ Contains topicwise list of solved problems.
 
 | Topic | Problems |
 | --- | ---: |
-| [Array](Topics/array/) | 53 |
+| [Array](Topics/array/) | 54 |
 | [Backtracking](Topics/backtracking/) | 3 |
 | [Binary Search](Topics/binary-search/) | 12 |
 | [Binary Tree](Topics/binary-tree/) | 1 |
@@ -82,6 +82,7 @@ Contains topicwise list of solved problems.
 | [Matrix](Topics/matrix/) | 18 |
 | [Merge Sort](Topics/merge-sort/) | 1 |
 | [Minimum Spanning Tree](Topics/minimum-spanning-tree/) | 1 |
+| [Monotonic Stack](Topics/monotonic-stack/) | 1 |
 | [Number Theory](Topics/number-theory/) | 3 |
 | [Prefix Sum](Topics/prefix-sum/) | 13 |
 | [Quickselect](Topics/quickselect/) | 1 |
@@ -93,7 +94,7 @@ Contains topicwise list of solved problems.
 | [Simulation](Topics/simulation/) | 6 |
 | [Sliding Window](Topics/sliding-window/) | 4 |
 | [Sorting](Topics/sorting/) | 14 |
-| [Stack](Topics/stack/) | 2 |
+| [Stack](Topics/stack/) | 3 |
 | [String](Topics/string/) | 23 |
 | [String Matching](Topics/string-matching/) | 2 |
 | [Suffix Array](Topics/suffix-array/) | 1 |
