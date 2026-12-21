@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-19T06:34:19.252Z",
+  "updatedAt": "2026-12-21T06:31:04.904Z",
   "problems": [
     {
       "frontendId": "1202",
@@ -184,6 +184,26 @@
           "path": "Leetcode-practice/1980-find-unique-binary-string/1980-find-unique-binary-string.java",
           "sha": "ee343a924900fc4d3e4157527e83ae344ac4cce2",
           "lastSyncedAt": "2026-11-19T13:54:23.602Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2060",
+      "title": "Check if an Original String Exists Given Two Encoded Strings",
+      "slug": "check-if-an-original-string-exists-given-two-encoded-strings",
+      "problemName": "2060-check-if-an-original-string-exists-given-two-encoded-strings",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/check-if-an-original-string-exists-given-two-encoded-strings/",
+      "folderPath": "Leetcode-practice/2060-check-if-an-original-string-exists-given-two-encoded-strings/",
+      "readmePath": "Leetcode-practice/2060-check-if-an-original-string-exists-given-two-encoded-strings/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "2060-check-if-an-original-string-exists-given-two-encoded-strings.java",
+          "path": "Leetcode-practice/2060-check-if-an-original-string-exists-given-two-encoded-strings/2060-check-if-an-original-string-exists-given-two-encoded-strings.java",
+          "sha": "ec14260ee44b3d56e95e9b812b522bd305c11b11",
+          "lastSyncedAt": "2026-12-21T06:31:04.904Z"
         }
       ]
     },
