@@ -5,7 +5,7 @@
     "name": "Sorting",
     "tagId": "61049"
   },
-  "updatedAt": "2026-12-19T06:34:24.030Z",
+  "updatedAt": "2026-12-22T08:59:31.281Z",
   "problems": [
     {
       "frontendId": "88",
@@ -224,6 +224,26 @@
           "path": "Leetcode-practice/3041-maximize-consecutive-elements-in-an-array-after-modification/3041-maximize-consecutive-elements-in-an-array-after-modification.java",
           "sha": "c5c7da78615fa8689e9c9ba3e2703e1598144b61",
           "lastSyncedAt": "2026-12-03T04:17:36.289Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3545",
+      "title": "Minimum Deletions for At Most K Distinct Characters",
+      "slug": "minimum-deletions-for-at-most-k-distinct-characters",
+      "problemName": "3545-minimum-deletions-for-at-most-k-distinct-characters",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/minimum-deletions-for-at-most-k-distinct-characters/",
+      "folderPath": "Leetcode-practice/3545-minimum-deletions-for-at-most-k-distinct-characters/",
+      "readmePath": "Leetcode-practice/3545-minimum-deletions-for-at-most-k-distinct-characters/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "3545-minimum-deletions-for-at-most-k-distinct-characters.java",
+          "path": "Leetcode-practice/3545-minimum-deletions-for-at-most-k-distinct-characters/3545-minimum-deletions-for-at-most-k-distinct-characters.java",
+          "sha": "7808a87fca08bb1f0b382865f27cb1304fc8b305",
+          "lastSyncedAt": "2026-12-22T08:59:31.281Z"
         }
       ]
     },
