@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-22T08:59:31.281Z",
+  "updatedAt": "2026-12-23T13:10:58.546Z",
   "problems": [
     {
       "frontendId": "1202",
@@ -264,6 +264,26 @@
           "path": "Leetcode-practice/2243-calculate-digit-sum-of-a-string/2243-calculate-digit-sum-of-a-string.java",
           "sha": "01abb2e444f120ae7ce031ef2dc24a9e4586f92c",
           "lastSyncedAt": "2026-11-28T10:40:08.978Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2262",
+      "title": "Total Appeal of A String",
+      "slug": "total-appeal-of-a-string",
+      "problemName": "2262-total-appeal-of-a-string",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/total-appeal-of-a-string/",
+      "folderPath": "Leetcode-practice/2262-total-appeal-of-a-string/",
+      "readmePath": "Leetcode-practice/2262-total-appeal-of-a-string/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "2262-total-appeal-of-a-string.java",
+          "path": "Leetcode-practice/2262-total-appeal-of-a-string/2262-total-appeal-of-a-string.java",
+          "sha": "945b4c1c099e9a2121f4a8a27d865716f3797a24",
+          "lastSyncedAt": "2026-12-23T13:10:58.546Z"
         }
       ]
     },
