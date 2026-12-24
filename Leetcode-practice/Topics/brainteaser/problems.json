@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "topic": {
+    "slug": "brainteaser",
+    "name": "Brainteaser",
+    "tagId": "32"
+  },
+  "updatedAt": "2026-12-24T05:03:59.170Z",
+  "problems": [
+    {
+      "frontendId": "319",
+      "title": "Bulb Switcher",
+      "slug": "bulb-switcher",
+      "problemName": "0319-bulb-switcher",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/bulb-switcher/",
+      "folderPath": "Leetcode-practice/0319-bulb-switcher/",
+      "readmePath": "Leetcode-practice/0319-bulb-switcher/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0319-bulb-switcher.java",
+          "path": "Leetcode-practice/0319-bulb-switcher/0319-bulb-switcher.java",
+          "sha": "dc8892c4ca8b4226187aeba52d7c145517b9e4ba",
+          "lastSyncedAt": "2026-12-24T05:03:59.170Z"
+        }
+      ]
+    }
+  ]
+}
