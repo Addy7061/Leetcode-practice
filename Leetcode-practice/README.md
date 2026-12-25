@@ -5,17 +5,16 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 83 | 27 | 41 | 15 |
+| 84 | 27 | 42 | 15 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 5 days | 23 days | 71 |
+| 6 days | 23 days | 72 |
 
 | Date | Problems |
 | --- | ---: |
-| 2026-12-10 | 1 |
 | 2026-12-11 | 1 |
 | 2026-12-12 | 1 |
 | 2026-12-13 | 1 |
@@ -29,6 +28,7 @@ Contains topicwise list of solved problems.
 | 2026-12-22 | 1 |
 | 2026-12-23 | 1 |
 | 2026-12-24 | 1 |
+| 2026-12-25 | 1 |
 
 ## Top Tags
 
@@ -39,9 +39,9 @@ Contains topicwise list of solved problems.
 | Matrix | 17 | 20% |
 | Dynamic Programming | 15 | 18% |
 | Sorting | 14 | 17% |
-| Greedy | 13 | 16% |
-| Hash Table | 13 | 16% |
-| Math | 12 | 14% |
+| Greedy | 13 | 15% |
+| Hash Table | 13 | 15% |
+| Math | 13 | 15% |
 | Prefix Sum | 12 | 14% |
 | Binary Search | 11 | 13% |
 
@@ -53,15 +53,15 @@ Contains topicwise list of solved problems.
 | [Backtracking](Topics/backtracking/) | 3 |
 | [Binary Search](Topics/binary-search/) | 12 |
 | [Binary Tree](Topics/binary-tree/) | 1 |
-| [Bit Manipulation](Topics/bit-manipulation/) | 2 |
+| [Bit Manipulation](Topics/bit-manipulation/) | 3 |
 | [Brainteaser](Topics/brainteaser/) | 1 |
-| [Breadth-First Search](Topics/breadth-first-search/) | 3 |
+| [Breadth-First Search](Topics/breadth-first-search/) | 4 |
 | [Bucket Sort](Topics/bucket-sort/) | 1 |
 | [Combinatorics](Topics/combinatorics/) | 1 |
 | [Counting](Topics/counting/) | 1 |
 | [Counting Sort](Topics/counting-sort/) | 1 |
 | [Data Stream](Topics/data-stream/) | 1 |
-| [Depth-First Search](Topics/depth-first-search/) | 6 |
+| [Depth-First Search](Topics/depth-first-search/) | 7 |
 | [Design](Topics/design/) | 3 |
 | [Directed Acyclic Graph](Topics/directed-acyclic-graph/) | 1 |
 | [Divide and Conquer](Topics/divide-and-conquer/) | 4 |
@@ -80,7 +80,7 @@ Contains topicwise list of solved problems.
 | [Inclusion-Exclusion Principle](Topics/inclusion-exclusion-principle/) | 1 |
 | [Least Common Multiple](Topics/least-common-multiple/) | 1 |
 | [Li Chao Tree](Topics/li-chao-tree/) | 1 |
-| [Math](Topics/math/) | 14 |
+| [Math](Topics/math/) | 15 |
 | [Matrix](Topics/matrix/) | 18 |
 | [Merge Sort](Topics/merge-sort/) | 1 |
 | [Minimum Spanning Tree](Topics/minimum-spanning-tree/) | 1 |
