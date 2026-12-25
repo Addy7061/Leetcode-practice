@@ -5,7 +5,7 @@
     "name": "Bit Manipulation",
     "tagId": "19"
   },
-  "updatedAt": "2026-11-28T10:40:00.755Z",
+  "updatedAt": "2026-12-25T07:46:22.192Z",
   "problems": [
     {
       "frontendId": "89",
@@ -24,6 +24,26 @@
           "path": "Leetcode-practice/0089-gray-code/0089-gray-code.java",
           "sha": "5f31f7cbbb1a1691e825483618c243621dc58aa4",
           "lastSyncedAt": "2026-11-28T10:40:00.755Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "672",
+      "title": "Bulb Switcher II",
+      "slug": "bulb-switcher-ii",
+      "problemName": "0672-bulb-switcher-ii",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/bulb-switcher-ii/",
+      "folderPath": "Leetcode-practice/0672-bulb-switcher-ii/",
+      "readmePath": "Leetcode-practice/0672-bulb-switcher-ii/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0672-bulb-switcher-ii.java",
+          "path": "Leetcode-practice/0672-bulb-switcher-ii/0672-bulb-switcher-ii.java",
+          "sha": "d2a9d50e9f26a723d9d0091b905f6f14b05094aa",
+          "lastSyncedAt": "2026-12-25T07:46:22.192Z"
         }
       ]
     },
