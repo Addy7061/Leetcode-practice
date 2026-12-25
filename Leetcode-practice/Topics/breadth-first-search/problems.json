@@ -5,8 +5,28 @@
     "name": "Breadth-First Search",
     "tagId": "22"
   },
-  "updatedAt": "2026-12-19T06:33:59.431Z",
+  "updatedAt": "2026-12-25T07:46:22.192Z",
   "problems": [
+    {
+      "frontendId": "672",
+      "title": "Bulb Switcher II",
+      "slug": "bulb-switcher-ii",
+      "problemName": "0672-bulb-switcher-ii",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/bulb-switcher-ii/",
+      "folderPath": "Leetcode-practice/0672-bulb-switcher-ii/",
+      "readmePath": "Leetcode-practice/0672-bulb-switcher-ii/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0672-bulb-switcher-ii.java",
+          "path": "Leetcode-practice/0672-bulb-switcher-ii/0672-bulb-switcher-ii.java",
+          "sha": "d2a9d50e9f26a723d9d0091b905f6f14b05094aa",
+          "lastSyncedAt": "2026-12-25T07:46:22.192Z"
+        }
+      ]
+    },
     {
       "frontendId": "1202",
       "title": "Smallest String With Swaps",
