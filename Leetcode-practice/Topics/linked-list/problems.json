@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "topic": {
+    "slug": "linked-list",
+    "name": "Linked List",
+    "tagId": "7"
+  },
+  "updatedAt": "2026-12-26T07:51:31.195Z",
+  "problems": [
+    {
+      "frontendId": "86",
+      "title": "Partition List",
+      "slug": "partition-list",
+      "problemName": "0086-partition-list",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/partition-list/",
+      "folderPath": "Leetcode-practice/0086-partition-list/",
+      "readmePath": "Leetcode-practice/0086-partition-list/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0086-partition-list.java",
+          "path": "Leetcode-practice/0086-partition-list/0086-partition-list.java",
+          "sha": "c1878ed79a6e000873298bbe61f85dc29c12956c",
+          "lastSyncedAt": "2026-12-26T07:51:31.195Z"
+        }
+      ]
+    }
+  ]
+}
