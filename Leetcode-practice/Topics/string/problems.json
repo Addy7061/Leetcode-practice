@@ -5,8 +5,28 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-23T13:10:58.546Z",
+  "updatedAt": "2026-12-26T07:54:48.715Z",
   "problems": [
+    {
+      "frontendId": "91",
+      "title": "Decode Ways",
+      "slug": "decode-ways",
+      "problemName": "0091-decode-ways",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/decode-ways/",
+      "folderPath": "Leetcode-practice/0091-decode-ways/",
+      "readmePath": "Leetcode-practice/0091-decode-ways/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0091-decode-ways.java",
+          "path": "Leetcode-practice/0091-decode-ways/0091-decode-ways.java",
+          "sha": "c886791cd2855f221808d8edb6dea16a2f93439c",
+          "lastSyncedAt": "2026-12-26T07:54:48.715Z"
+        }
+      ]
+    },
     {
       "frontendId": "1202",
       "title": "Smallest String With Swaps",
