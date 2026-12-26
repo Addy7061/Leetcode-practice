@@ -5,7 +5,7 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-12-23T13:10:58.546Z",
+  "updatedAt": "2026-12-26T07:47:46.722Z",
   "problems": [
     {
       "frontendId": "1202",
@@ -264,6 +264,26 @@
           "path": "Leetcode-practice/3761-minimum-absolute-distance-between-mirror-pairs/3761-minimum-absolute-distance-between-mirror-pairs.java",
           "sha": "fd30b2bc61446bafbfdd0008db4eb5643572488c",
           "lastSyncedAt": "2026-11-20T07:17:52.723Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3842",
+      "title": "Toggle Light Bulbs",
+      "slug": "toggle-light-bulbs",
+      "problemName": "3842-toggle-light-bulbs",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/toggle-light-bulbs/",
+      "folderPath": "Leetcode-practice/3842-toggle-light-bulbs/",
+      "readmePath": "Leetcode-practice/3842-toggle-light-bulbs/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "3842-toggle-light-bulbs.java",
+          "path": "Leetcode-practice/3842-toggle-light-bulbs/3842-toggle-light-bulbs.java",
+          "sha": "eab62dd7c33ccf857c47d55d3d7406a3f2bf84a9",
+          "lastSyncedAt": "2026-12-26T07:47:46.722Z"
         }
       ]
     },
