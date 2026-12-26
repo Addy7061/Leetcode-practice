@@ -5,7 +5,7 @@
     "name": "Dynamic Programming",
     "tagId": "13"
   },
-  "updatedAt": "2026-12-23T13:10:58.546Z",
+  "updatedAt": "2026-12-26T07:54:48.715Z",
   "problems": [
     {
       "frontendId": "53",
@@ -24,6 +24,26 @@
           "path": "Leetcode-practice/0053-maximum-subarray/0053-maximum-subarray.java",
           "sha": "3573d72b58668ea2319c499e26d99a09384887f4",
           "lastSyncedAt": "2026-11-28T10:41:08.448Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "91",
+      "title": "Decode Ways",
+      "slug": "decode-ways",
+      "problemName": "0091-decode-ways",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/decode-ways/",
+      "folderPath": "Leetcode-practice/0091-decode-ways/",
+      "readmePath": "Leetcode-practice/0091-decode-ways/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0091-decode-ways.java",
+          "path": "Leetcode-practice/0091-decode-ways/0091-decode-ways.java",
+          "sha": "c886791cd2855f221808d8edb6dea16a2f93439c",
+          "lastSyncedAt": "2026-12-26T07:54:48.715Z"
         }
       ]
     },
