@@ -5,7 +5,7 @@
     "name": "Simulation",
     "tagId": "61055"
   },
-  "updatedAt": "2026-12-26T07:47:46.722Z",
+  "updatedAt": "2026-12-27T05:25:12.884Z",
   "problems": [
     {
       "frontendId": "1545",
@@ -144,6 +144,26 @@
           "path": "Leetcode-practice/3842-toggle-light-bulbs/3842-toggle-light-bulbs.java",
           "sha": "eab62dd7c33ccf857c47d55d3d7406a3f2bf84a9",
           "lastSyncedAt": "2026-12-26T07:47:46.722Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3894",
+      "title": "Traffic Signal Color",
+      "slug": "traffic-signal-color",
+      "problemName": "3894-traffic-signal-color",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/traffic-signal-color/",
+      "folderPath": "Leetcode-practice/3894-traffic-signal-color/",
+      "readmePath": "Leetcode-practice/3894-traffic-signal-color/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "3894-traffic-signal-color.java",
+          "path": "Leetcode-practice/3894-traffic-signal-color/3894-traffic-signal-color.java",
+          "sha": "b79c49eb1055fabdd284e47d8fe39c479bd08b96",
+          "lastSyncedAt": "2026-12-27T05:25:12.884Z"
         }
       ]
     }
