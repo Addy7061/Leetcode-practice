@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "topic": {
+    "slug": "binary-search-tree",
+    "name": "Binary Search Tree",
+    "tagId": "30"
+  },
+  "updatedAt": "2026-12-27T05:31:45.539Z",
+  "problems": [
+    {
+      "frontendId": "99",
+      "title": "Recover Binary Search Tree",
+      "slug": "recover-binary-search-tree",
+      "problemName": "0099-recover-binary-search-tree",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/recover-binary-search-tree/",
+      "folderPath": "Leetcode-practice/0099-recover-binary-search-tree/",
+      "readmePath": "Leetcode-practice/0099-recover-binary-search-tree/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0099-recover-binary-search-tree.java",
+          "path": "Leetcode-practice/0099-recover-binary-search-tree/0099-recover-binary-search-tree.java",
+          "sha": "88100401fd0b38f6eb18de0c07b5cb1e36599cf4",
+          "lastSyncedAt": "2026-12-27T05:31:45.539Z"
+        }
+      ]
+    }
+  ]
+}
