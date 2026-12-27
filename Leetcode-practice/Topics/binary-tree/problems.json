@@ -5,7 +5,7 @@
     "name": "Binary Tree",
     "tagId": "61057"
   },
-  "updatedAt": "2026-12-27T05:31:45.539Z",
+  "updatedAt": "2026-12-27T05:31:59.571Z",
   "problems": [
     {
       "frontendId": "94",
@@ -24,6 +24,26 @@
           "path": "Leetcode-practice/0094-binary-tree-inorder-traversal/0094-binary-tree-inorder-traversal.java",
           "sha": "a37c4cb6b2ce746dfc231e6250b5f6dd907cc07f",
           "lastSyncedAt": "2026-11-28T10:40:14.511Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "98",
+      "title": "Validate Binary Search Tree",
+      "slug": "validate-binary-search-tree",
+      "problemName": "0098-validate-binary-search-tree",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/validate-binary-search-tree/",
+      "folderPath": "Leetcode-practice/0098-validate-binary-search-tree/",
+      "readmePath": "Leetcode-practice/0098-validate-binary-search-tree/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0098-validate-binary-search-tree.java",
+          "path": "Leetcode-practice/0098-validate-binary-search-tree/0098-validate-binary-search-tree.java",
+          "sha": "3774fbc411a65490eb4566704ceb7e871e2bdfc0",
+          "lastSyncedAt": "2026-12-27T05:31:59.571Z"
         }
       ]
     },
