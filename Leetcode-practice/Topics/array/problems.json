@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-26T07:49:12.579Z",
+  "updatedAt": "2026-12-28T05:52:11.639Z",
   "problems": [
     {
       "frontendId": "4",
@@ -1104,6 +1104,26 @@
           "path": "Leetcode-practice/3947-maximum-number-of-items-from-sale-ii/3947-maximum-number-of-items-from-sale-ii.java",
           "sha": "1f9bcf7754b93757b294ef349e1b73cb779cd001",
           "lastSyncedAt": "2026-12-04T07:05:12.424Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3964",
+      "title": "Minimum Lights to Illuminate a Road",
+      "slug": "minimum-lights-to-illuminate-a-road",
+      "problemName": "3964-minimum-lights-to-illuminate-a-road",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/minimum-lights-to-illuminate-a-road/",
+      "folderPath": "Leetcode-practice/3964-minimum-lights-to-illuminate-a-road/",
+      "readmePath": "Leetcode-practice/3964-minimum-lights-to-illuminate-a-road/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "3964-minimum-lights-to-illuminate-a-road.java",
+          "path": "Leetcode-practice/3964-minimum-lights-to-illuminate-a-road/3964-minimum-lights-to-illuminate-a-road.java",
+          "sha": "8b3bb00a4074cee6ecc4729c179f7b3815fa31d6",
+          "lastSyncedAt": "2026-12-28T05:52:11.639Z"
         }
       ]
     }
