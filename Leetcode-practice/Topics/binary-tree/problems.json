@@ -5,7 +5,7 @@
     "name": "Binary Tree",
     "tagId": "61057"
   },
-  "updatedAt": "2026-12-29T13:26:38.186Z",
+  "updatedAt": "2026-12-29T13:27:01.928Z",
   "problems": [
     {
       "frontendId": "94",
@@ -24,6 +24,26 @@
           "path": "Leetcode-practice/0094-binary-tree-inorder-traversal/0094-binary-tree-inorder-traversal.java",
           "sha": "a37c4cb6b2ce746dfc231e6250b5f6dd907cc07f",
           "lastSyncedAt": "2026-11-28T10:40:14.511Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "95",
+      "title": "Unique Binary Search Trees II",
+      "slug": "unique-binary-search-trees-ii",
+      "problemName": "0095-unique-binary-search-trees-ii",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/unique-binary-search-trees-ii/",
+      "folderPath": "Leetcode-practice/0095-unique-binary-search-trees-ii/",
+      "readmePath": "Leetcode-practice/0095-unique-binary-search-trees-ii/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0095-unique-binary-search-trees-ii.java",
+          "path": "Leetcode-practice/0095-unique-binary-search-trees-ii/0095-unique-binary-search-trees-ii.java",
+          "sha": "c8a0d642f8f158eca3fb7cac2da5608c0e8ca1aa",
+          "lastSyncedAt": "2026-12-29T13:27:01.928Z"
         }
       ]
     },
