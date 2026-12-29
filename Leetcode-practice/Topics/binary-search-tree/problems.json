@@ -5,8 +5,28 @@
     "name": "Binary Search Tree",
     "tagId": "30"
   },
-  "updatedAt": "2026-12-29T13:26:38.186Z",
+  "updatedAt": "2026-12-29T13:27:01.928Z",
   "problems": [
+    {
+      "frontendId": "95",
+      "title": "Unique Binary Search Trees II",
+      "slug": "unique-binary-search-trees-ii",
+      "problemName": "0095-unique-binary-search-trees-ii",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/unique-binary-search-trees-ii/",
+      "folderPath": "Leetcode-practice/0095-unique-binary-search-trees-ii/",
+      "readmePath": "Leetcode-practice/0095-unique-binary-search-trees-ii/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0095-unique-binary-search-trees-ii.java",
+          "path": "Leetcode-practice/0095-unique-binary-search-trees-ii/0095-unique-binary-search-trees-ii.java",
+          "sha": "c8a0d642f8f158eca3fb7cac2da5608c0e8ca1aa",
+          "lastSyncedAt": "2026-12-29T13:27:01.928Z"
+        }
+      ]
+    },
     {
       "frontendId": "96",
       "title": "Unique Binary Search Trees",
