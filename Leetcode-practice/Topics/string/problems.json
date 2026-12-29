@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-29T13:28:39.759Z",
+  "updatedAt": "2026-12-29T13:28:52.381Z",
   "problems": [
     {
       "frontendId": "87",
@@ -283,7 +283,7 @@
           "filename": "2060-check-if-an-original-string-exists-given-two-encoded-strings.java",
           "path": "Leetcode-practice/2060-check-if-an-original-string-exists-given-two-encoded-strings/2060-check-if-an-original-string-exists-given-two-encoded-strings.java",
           "sha": "ec14260ee44b3d56e95e9b812b522bd305c11b11",
-          "lastSyncedAt": "2026-12-21T06:31:04.904Z"
+          "lastSyncedAt": "2026-12-29T13:28:52.381Z"
         }
       ]
     },
