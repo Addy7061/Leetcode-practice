@@ -5,7 +5,7 @@
     "name": "Binary Search",
     "tagId": "11"
   },
-  "updatedAt": "2026-12-29T13:32:02.827Z",
+  "updatedAt": "2026-12-29T13:33:02.686Z",
   "problems": [
     {
       "frontendId": "4",
@@ -243,7 +243,7 @@
           "filename": "3934-smallest-unique-subarray.java",
           "path": "Leetcode-practice/3934-smallest-unique-subarray/3934-smallest-unique-subarray.java",
           "sha": "944219e15b0412d7d834975e8d65692482b8c535",
-          "lastSyncedAt": "2026-12-03T04:16:34.304Z"
+          "lastSyncedAt": "2026-12-29T13:33:02.686Z"
         }
       ]
     }
