@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-29T13:25:49.283Z",
+  "updatedAt": "2026-12-29T13:27:40.482Z",
   "problems": [
     {
       "frontendId": "4",
@@ -124,6 +124,26 @@
           "path": "Leetcode-practice/0088-merge-sorted-array/0088-merge-sorted-array.java",
           "sha": "acf618a3b8d77a9ea5867178f94c6f5bbf62b25a",
           "lastSyncedAt": "2026-11-28T10:41:35.848Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "90",
+      "title": "Subsets II",
+      "slug": "subsets-ii",
+      "problemName": "0090-subsets-ii",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/subsets-ii/",
+      "folderPath": "Leetcode-practice/0090-subsets-ii/",
+      "readmePath": "Leetcode-practice/0090-subsets-ii/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0090-subsets-ii.java",
+          "path": "Leetcode-practice/0090-subsets-ii/0090-subsets-ii.java",
+          "sha": "69d57e4fa606591685493645a9bf49a6e7bb9331",
+          "lastSyncedAt": "2026-12-29T13:27:40.482Z"
         }
       ]
     },
