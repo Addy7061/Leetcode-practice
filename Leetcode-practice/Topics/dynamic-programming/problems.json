@@ -5,7 +5,7 @@
     "name": "Dynamic Programming",
     "tagId": "13"
   },
-  "updatedAt": "2026-12-29T13:26:27.282Z",
+  "updatedAt": "2026-12-29T13:26:38.186Z",
   "problems": [
     {
       "frontendId": "53",
@@ -44,6 +44,26 @@
           "path": "Leetcode-practice/0091-decode-ways/0091-decode-ways.java",
           "sha": "c886791cd2855f221808d8edb6dea16a2f93439c",
           "lastSyncedAt": "2026-12-26T07:54:48.715Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "96",
+      "title": "Unique Binary Search Trees",
+      "slug": "unique-binary-search-trees",
+      "problemName": "0096-unique-binary-search-trees",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/unique-binary-search-trees/",
+      "folderPath": "Leetcode-practice/0096-unique-binary-search-trees/",
+      "readmePath": "Leetcode-practice/0096-unique-binary-search-trees/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0096-unique-binary-search-trees.java",
+          "path": "Leetcode-practice/0096-unique-binary-search-trees/0096-unique-binary-search-trees.java",
+          "sha": "002edbdc6ef9a408599e288fb60b5a3e1310ed4f",
+          "lastSyncedAt": "2026-12-29T13:26:38.186Z"
         }
       ]
     },
