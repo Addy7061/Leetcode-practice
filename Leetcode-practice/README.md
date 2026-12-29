@@ -5,56 +5,56 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 91 | 29 | 47 | 15 |
+| 98 | 30 | 52 | 16 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 9 days | 23 days | 75 |
+| 0 days | 33 days | 76 |
 
 | Date | Problems |
 | --- | ---: |
-| 2026-12-14 | 1 |
 | 2026-12-15 | 1 |
 | 2026-12-16 | 1 |
 | 2026-12-17 | 1 |
 | 2026-12-18 | 1 |
+| 2026-12-19 | 1 |
 | 2026-12-20 | 1 |
 | 2026-12-21 | 1 |
 | 2026-12-22 | 1 |
 | 2026-12-23 | 1 |
 | 2026-12-24 | 1 |
 | 2026-12-25 | 1 |
-| 2026-12-26 | 3 |
-| 2026-12-27 | 3 |
+| 2026-12-26 | 8 |
+| 2026-12-27 | 4 |
 | 2026-12-28 | 1 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 53 | 58% |
-| String | 27 | 30% |
-| Matrix | 17 | 19% |
-| Dynamic Programming | 16 | 18% |
-| Sorting | 15 | 16% |
-| Hash Table | 14 | 15% |
-| Math | 14 | 15% |
-| Greedy | 13 | 14% |
-| Prefix Sum | 13 | 14% |
-| Binary Search | 11 | 12% |
+| Array | 55 | 56% |
+| String | 30 | 31% |
+| Dynamic Programming | 19 | 19% |
+| Matrix | 17 | 17% |
+| Math | 15 | 15% |
+| Sorting | 15 | 15% |
+| Hash Table | 14 | 14% |
+| Greedy | 13 | 13% |
+| Prefix Sum | 13 | 13% |
+| Binary Search | 11 | 11% |
 
 ## Topics
 
 | Topic | Problems |
 | --- | ---: |
-| [Array](Topics/array/) | 56 |
-| [Backtracking](Topics/backtracking/) | 3 |
+| [Array](Topics/array/) | 58 |
+| [Backtracking](Topics/backtracking/) | 6 |
 | [Binary Search](Topics/binary-search/) | 12 |
-| [Binary Search Tree](Topics/binary-search-tree/) | 2 |
-| [Binary Tree](Topics/binary-tree/) | 4 |
-| [Bit Manipulation](Topics/bit-manipulation/) | 3 |
+| [Binary Search Tree](Topics/binary-search-tree/) | 4 |
+| [Binary Tree](Topics/binary-tree/) | 6 |
+| [Bit Manipulation](Topics/bit-manipulation/) | 4 |
 | [Brainteaser](Topics/brainteaser/) | 1 |
 | [Breadth-First Search](Topics/breadth-first-search/) | 5 |
 | [Bucket Sort](Topics/bucket-sort/) | 1 |
@@ -66,7 +66,7 @@ Contains topicwise list of solved problems.
 | [Design](Topics/design/) | 3 |
 | [Directed Acyclic Graph](Topics/directed-acyclic-graph/) | 1 |
 | [Divide and Conquer](Topics/divide-and-conquer/) | 4 |
-| [Dynamic Programming](Topics/dynamic-programming/) | 17 |
+| [Dynamic Programming](Topics/dynamic-programming/) | 21 |
 | [Enumeration](Topics/enumeration/) | 4 |
 | [Euclidean Algorithm](Topics/euclidean-algorithm/) | 1 |
 | [Eulerian Circuit](Topics/eulerian-circuit/) | 1 |
@@ -81,8 +81,8 @@ Contains topicwise list of solved problems.
 | [Inclusion-Exclusion Principle](Topics/inclusion-exclusion-principle/) | 1 |
 | [Least Common Multiple](Topics/least-common-multiple/) | 1 |
 | [Li Chao Tree](Topics/li-chao-tree/) | 1 |
-| [Linked List](Topics/linked-list/) | 1 |
-| [Math](Topics/math/) | 16 |
+| [Linked List](Topics/linked-list/) | 2 |
+| [Math](Topics/math/) | 17 |
 | [Matrix](Topics/matrix/) | 18 |
 | [Merge Sort](Topics/merge-sort/) | 1 |
 | [Minimum Spanning Tree](Topics/minimum-spanning-tree/) | 1 |
@@ -99,11 +99,11 @@ Contains topicwise list of solved problems.
 | [Sliding Window](Topics/sliding-window/) | 4 |
 | [Sorting](Topics/sorting/) | 16 |
 | [Stack](Topics/stack/) | 3 |
-| [String](Topics/string/) | 29 |
+| [String](Topics/string/) | 32 |
 | [String Matching](Topics/string-matching/) | 2 |
 | [Suffix Array](Topics/suffix-array/) | 1 |
 | [Topological Sort](Topics/topological-sort/) | 1 |
-| [Tree](Topics/tree/) | 5 |
-| [Two Pointers](Topics/two-pointers/) | 7 |
+| [Tree](Topics/tree/) | 7 |
+| [Two Pointers](Topics/two-pointers/) | 8 |
 | [Union-Find](Topics/union-find/) | 4 |
 <!---LeetHub Summary End-->
