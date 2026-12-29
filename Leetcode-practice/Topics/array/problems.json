@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-29T13:33:02.686Z",
+  "updatedAt": "2026-12-29T13:33:19.304Z",
   "problems": [
     {
       "frontendId": "4",
@@ -863,7 +863,7 @@
           "filename": "3411-maximum-subarray-with-equal-products.java",
           "path": "Leetcode-practice/3411-maximum-subarray-with-equal-products/3411-maximum-subarray-with-equal-products.java",
           "sha": "9cb0fbd1dfe12b1e2e5044c13bc9194f1b98c7df",
-          "lastSyncedAt": "2026-12-03T04:16:51.339Z"
+          "lastSyncedAt": "2026-12-29T13:33:19.304Z"
         }
       ]
     },
