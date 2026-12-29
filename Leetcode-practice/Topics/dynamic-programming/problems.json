@@ -5,7 +5,7 @@
     "name": "Dynamic Programming",
     "tagId": "13"
   },
-  "updatedAt": "2026-12-29T13:31:35.785Z",
+  "updatedAt": "2026-12-29T13:32:48.148Z",
   "problems": [
     {
       "frontendId": "53",
@@ -423,7 +423,7 @@
           "filename": "3946-maximum-number-of-items-from-sale-i.java",
           "path": "Leetcode-practice/3946-maximum-number-of-items-from-sale-i/3946-maximum-number-of-items-from-sale-i.java",
           "sha": "bc35f66c2811add38b08f5189907d0c461c34c0d",
-          "lastSyncedAt": "2026-12-03T04:16:18.862Z"
+          "lastSyncedAt": "2026-12-29T13:32:48.148Z"
         }
       ]
     }
