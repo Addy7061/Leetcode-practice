@@ -5,7 +5,7 @@
     "name": "Depth-First Search",
     "tagId": "21"
   },
-  "updatedAt": "2026-12-29T13:26:09.881Z",
+  "updatedAt": "2026-12-29T13:26:19.258Z",
   "problems": [
     {
       "frontendId": "94",
@@ -43,7 +43,7 @@
           "filename": "0098-validate-binary-search-tree.java",
           "path": "Leetcode-practice/0098-validate-binary-search-tree/0098-validate-binary-search-tree.java",
           "sha": "3774fbc411a65490eb4566704ceb7e871e2bdfc0",
-          "lastSyncedAt": "2026-12-27T05:31:59.571Z"
+          "lastSyncedAt": "2026-12-29T13:26:19.258Z"
         }
       ]
     },
