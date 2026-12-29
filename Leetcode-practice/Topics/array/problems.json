@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-29T13:28:58.081Z",
+  "updatedAt": "2026-12-29T13:29:10.486Z",
   "problems": [
     {
       "frontendId": "4",
@@ -444,6 +444,26 @@
           "path": "Leetcode-practice/1886-determine-whether-matrix-can-be-obtained-by-rotation/1886-determine-whether-matrix-can-be-obtained-by-rotation.java",
           "sha": "3779b6ddc170ecba2cef00c530c24c7cee2197b1",
           "lastSyncedAt": "2026-11-19T13:51:43.829Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1961",
+      "title": "Check If String Is a Prefix of Array",
+      "slug": "check-if-string-is-a-prefix-of-array",
+      "problemName": "1961-check-if-string-is-a-prefix-of-array",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/check-if-string-is-a-prefix-of-array/",
+      "folderPath": "Leetcode-practice/1961-check-if-string-is-a-prefix-of-array/",
+      "readmePath": "Leetcode-practice/1961-check-if-string-is-a-prefix-of-array/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "1961-check-if-string-is-a-prefix-of-array.java",
+          "path": "Leetcode-practice/1961-check-if-string-is-a-prefix-of-array/1961-check-if-string-is-a-prefix-of-array.java",
+          "sha": "0f8f2d14a08dab9345bf39ddd14c5da1545eadad",
+          "lastSyncedAt": "2026-12-29T13:29:10.486Z"
         }
       ]
     },
