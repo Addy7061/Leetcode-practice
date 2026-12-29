@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-29T13:26:49.969Z",
+  "updatedAt": "2026-12-29T13:27:17.248Z",
   "problems": [
     {
       "frontendId": "91",
@@ -24,6 +24,26 @@
           "path": "Leetcode-practice/0091-decode-ways/0091-decode-ways.java",
           "sha": "c886791cd2855f221808d8edb6dea16a2f93439c",
           "lastSyncedAt": "2026-12-26T07:54:48.715Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "93",
+      "title": "Restore IP Addresses",
+      "slug": "restore-ip-addresses",
+      "problemName": "0093-restore-ip-addresses",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/restore-ip-addresses/",
+      "folderPath": "Leetcode-practice/0093-restore-ip-addresses/",
+      "readmePath": "Leetcode-practice/0093-restore-ip-addresses/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0093-restore-ip-addresses.java",
+          "path": "Leetcode-practice/0093-restore-ip-addresses/0093-restore-ip-addresses.java",
+          "sha": "bf3c5121ff43fef6b6cb342399ac4d787948cff7",
+          "lastSyncedAt": "2026-12-29T13:27:17.248Z"
         }
       ]
     },
