@@ -5,7 +5,7 @@
     "name": "Prefix Sum",
     "tagId": "61068"
   },
-  "updatedAt": "2026-12-28T05:52:11.639Z",
+  "updatedAt": "2026-12-29T13:25:49.283Z",
   "problems": [
     {
       "frontendId": "1352",
@@ -283,7 +283,7 @@
           "filename": "3964-minimum-lights-to-illuminate-a-road.java",
           "path": "Leetcode-practice/3964-minimum-lights-to-illuminate-a-road/3964-minimum-lights-to-illuminate-a-road.java",
           "sha": "8b3bb00a4074cee6ecc4729c179f7b3815fa31d6",
-          "lastSyncedAt": "2026-12-28T05:52:11.639Z"
+          "lastSyncedAt": "2026-12-29T13:25:49.283Z"
         }
       ]
     }
