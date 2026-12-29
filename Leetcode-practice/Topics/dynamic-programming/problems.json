@@ -5,7 +5,7 @@
     "name": "Dynamic Programming",
     "tagId": "13"
   },
-  "updatedAt": "2026-12-29T13:27:30.685Z",
+  "updatedAt": "2026-12-29T13:27:52.554Z",
   "problems": [
     {
       "frontendId": "53",
@@ -24,6 +24,26 @@
           "path": "Leetcode-practice/0053-maximum-subarray/0053-maximum-subarray.java",
           "sha": "3573d72b58668ea2319c499e26d99a09384887f4",
           "lastSyncedAt": "2026-11-28T10:41:08.448Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "87",
+      "title": "Scramble String",
+      "slug": "scramble-string",
+      "problemName": "0087-scramble-string",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/scramble-string/",
+      "folderPath": "Leetcode-practice/0087-scramble-string/",
+      "readmePath": "Leetcode-practice/0087-scramble-string/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0087-scramble-string.java",
+          "path": "Leetcode-practice/0087-scramble-string/0087-scramble-string.java",
+          "sha": "9cc30f865ad86d5527ac235655cf1217cf38acd1",
+          "lastSyncedAt": "2026-12-29T13:27:52.554Z"
         }
       ]
     },
