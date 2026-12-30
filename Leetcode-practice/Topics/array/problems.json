@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-29T13:33:55.244Z",
+  "updatedAt": "2026-12-30T05:51:13.459Z",
   "problems": [
     {
       "frontendId": "4",
@@ -504,6 +504,26 @@
           "path": "Leetcode-practice/1992-find-all-groups-of-farmland/1992-find-all-groups-of-farmland.java",
           "sha": "f8ce57f9dd32f1144437bbe860c59ba201f6f854",
           "lastSyncedAt": "2026-12-29T13:29:42.682Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2053",
+      "title": "Kth Distinct String in an Array",
+      "slug": "kth-distinct-string-in-an-array",
+      "problemName": "2053-kth-distinct-string-in-an-array",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/kth-distinct-string-in-an-array/",
+      "folderPath": "Leetcode-practice/2053-kth-distinct-string-in-an-array/",
+      "readmePath": "Leetcode-practice/2053-kth-distinct-string-in-an-array/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "2053-kth-distinct-string-in-an-array.java",
+          "path": "Leetcode-practice/2053-kth-distinct-string-in-an-array/2053-kth-distinct-string-in-an-array.java",
+          "sha": "cdb4de777dbc63dabeef4c6d20607fc49f5f73ec",
+          "lastSyncedAt": "2026-12-30T05:51:13.459Z"
         }
       ]
     },
