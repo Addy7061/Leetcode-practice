@@ -5,18 +5,16 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 98 | 30 | 52 | 16 |
+| 100 | 32 | 52 | 16 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 0 days | 33 days | 76 |
+| 2 days | 33 days | 78 |
 
 | Date | Problems |
 | --- | ---: |
-| 2026-12-15 | 1 |
-| 2026-12-16 | 1 |
 | 2026-12-17 | 1 |
 | 2026-12-18 | 1 |
 | 2026-12-19 | 1 |
@@ -29,18 +27,20 @@ Contains topicwise list of solved problems.
 | 2026-12-26 | 8 |
 | 2026-12-27 | 4 |
 | 2026-12-28 | 1 |
+| 2026-12-30 | 1 |
+| 2026-12-31 | 1 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 55 | 56% |
-| String | 30 | 31% |
+| Array | 56 | 56% |
+| String | 31 | 31% |
 | Dynamic Programming | 19 | 19% |
 | Matrix | 17 | 17% |
+| Hash Table | 15 | 15% |
 | Math | 15 | 15% |
 | Sorting | 15 | 15% |
-| Hash Table | 14 | 14% |
 | Greedy | 13 | 13% |
 | Prefix Sum | 13 | 13% |
 | Binary Search | 11 | 11% |
@@ -49,7 +49,7 @@ Contains topicwise list of solved problems.
 
 | Topic | Problems |
 | --- | ---: |
-| [Array](Topics/array/) | 58 |
+| [Array](Topics/array/) | 59 |
 | [Backtracking](Topics/backtracking/) | 6 |
 | [Binary Search](Topics/binary-search/) | 12 |
 | [Binary Search Tree](Topics/binary-search-tree/) | 4 |
@@ -59,7 +59,7 @@ Contains topicwise list of solved problems.
 | [Breadth-First Search](Topics/breadth-first-search/) | 5 |
 | [Bucket Sort](Topics/bucket-sort/) | 1 |
 | [Combinatorics](Topics/combinatorics/) | 1 |
-| [Counting](Topics/counting/) | 1 |
+| [Counting](Topics/counting/) | 2 |
 | [Counting Sort](Topics/counting-sort/) | 1 |
 | [Data Stream](Topics/data-stream/) | 1 |
 | [Depth-First Search](Topics/depth-first-search/) | 10 |
@@ -72,11 +72,11 @@ Contains topicwise list of solved problems.
 | [Eulerian Circuit](Topics/eulerian-circuit/) | 1 |
 | [Eulerian Path](Topics/eulerian-path/) | 1 |
 | [Fermat's Little Theorem](Topics/fermats-little-theorem/) | 1 |
-| [Graph Theory](Topics/graph/) | 4 |
+| [Graph Theory](Topics/graph/) | 5 |
 | [Greatest Common Divisor](Topics/greatest-common-divisor/) | 1 |
 | [Greedy](Topics/greedy/) | 13 |
 | [Hash Function](Topics/hash-function/) | 1 |
-| [Hash Table](Topics/hash-table/) | 15 |
+| [Hash Table](Topics/hash-table/) | 16 |
 | [Heap (Priority Queue)](Topics/heap-priority-queue/) | 5 |
 | [Inclusion-Exclusion Principle](Topics/inclusion-exclusion-principle/) | 1 |
 | [Least Common Multiple](Topics/least-common-multiple/) | 1 |
@@ -99,7 +99,7 @@ Contains topicwise list of solved problems.
 | [Sliding Window](Topics/sliding-window/) | 4 |
 | [Sorting](Topics/sorting/) | 16 |
 | [Stack](Topics/stack/) | 3 |
-| [String](Topics/string/) | 32 |
+| [String](Topics/string/) | 33 |
 | [String Matching](Topics/string-matching/) | 2 |
 | [Suffix Array](Topics/suffix-array/) | 1 |
 | [Topological Sort](Topics/topological-sort/) | 1 |
