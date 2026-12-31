@@ -5,7 +5,7 @@
     "name": "Graph Theory",
     "tagId": "24"
   },
-  "updatedAt": "2026-12-31T07:07:06.435Z",
+  "updatedAt": "2026-12-31T07:08:58.328Z",
   "problems": [
     {
       "frontendId": "1203",
@@ -43,7 +43,7 @@
           "filename": "1791-find-center-of-star-graph.java",
           "path": "Leetcode-practice/1791-find-center-of-star-graph/1791-find-center-of-star-graph.java",
           "sha": "27aeccc24a7fd7f778cc8c22b564006c630ffd0d",
-          "lastSyncedAt": "2026-12-31T07:07:06.435Z"
+          "lastSyncedAt": "2026-12-31T07:08:58.328Z"
         }
       ]
     },
