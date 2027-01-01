@@ -5,7 +5,7 @@
     "name": "Binary Search",
     "tagId": "11"
   },
-  "updatedAt": "2026-12-29T13:33:02.686Z",
+  "updatedAt": "2027-01-01T12:55:27.355Z",
   "problems": [
     {
       "frontendId": "4",
@@ -104,6 +104,26 @@
           "path": "Leetcode-practice/0162-find-peak-element/0162-find-peak-element.java",
           "sha": "9ae5e8f1513eae85a8e774298f21af81ef13a30f",
           "lastSyncedAt": "2026-11-28T10:41:45.109Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "278",
+      "title": "First Bad Version",
+      "slug": "first-bad-version",
+      "problemName": "0278-first-bad-version",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/first-bad-version/",
+      "folderPath": "Leetcode-practice/0278-first-bad-version/",
+      "readmePath": "Leetcode-practice/0278-first-bad-version/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0278-first-bad-version.java",
+          "path": "Leetcode-practice/0278-first-bad-version/0278-first-bad-version.java",
+          "sha": "2e492d7942cf32b4c68b96d5e043aae90af48a1c",
+          "lastSyncedAt": "2027-01-01T12:55:27.355Z"
         }
       ]
     },
