@@ -5,17 +5,16 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 101 | 33 | 52 | 16 |
+| 102 | 34 | 52 | 16 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 3 days | 33 days | 79 |
+| 4 days | 33 days | 80 |
 
 | Date | Problems |
 | --- | ---: |
-| 2026-12-18 | 1 |
 | 2026-12-19 | 1 |
 | 2026-12-20 | 1 |
 | 2026-12-21 | 1 |
@@ -29,16 +28,17 @@ Contains topicwise list of solved problems.
 | 2026-12-30 | 1 |
 | 2026-12-31 | 1 |
 | 2027-01-01 | 1 |
+| 2027-01-02 | 1 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
 | Array | 56 | 55% |
-| String | 31 | 31% |
+| String | 32 | 31% |
 | Dynamic Programming | 19 | 19% |
 | Matrix | 17 | 17% |
-| Hash Table | 15 | 15% |
+| Hash Table | 16 | 16% |
 | Math | 15 | 15% |
 | Sorting | 15 | 15% |
 | Greedy | 13 | 13% |
@@ -76,7 +76,7 @@ Contains topicwise list of solved problems.
 | [Greatest Common Divisor](Topics/greatest-common-divisor/) | 1 |
 | [Greedy](Topics/greedy/) | 13 |
 | [Hash Function](Topics/hash-function/) | 1 |
-| [Hash Table](Topics/hash-table/) | 16 |
+| [Hash Table](Topics/hash-table/) | 17 |
 | [Heap (Priority Queue)](Topics/heap-priority-queue/) | 5 |
 | [Inclusion-Exclusion Principle](Topics/inclusion-exclusion-principle/) | 1 |
 | [Interactive](Topics/interactive/) | 1 |
@@ -100,7 +100,7 @@ Contains topicwise list of solved problems.
 | [Sliding Window](Topics/sliding-window/) | 4 |
 | [Sorting](Topics/sorting/) | 16 |
 | [Stack](Topics/stack/) | 3 |
-| [String](Topics/string/) | 33 |
+| [String](Topics/string/) | 34 |
 | [String Matching](Topics/string-matching/) | 2 |
 | [Suffix Array](Topics/suffix-array/) | 1 |
 | [Topological Sort](Topics/topological-sort/) | 1 |
