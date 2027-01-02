@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-30T05:51:13.459Z",
+  "updatedAt": "2027-01-02T05:50:28.505Z",
   "problems": [
     {
       "frontendId": "87",
@@ -204,6 +204,26 @@
           "path": "Leetcode-practice/1784-check-if-binary-string-has-at-most-one-segment-of-ones/1784-check-if-binary-string-has-at-most-one-segment-of-ones.java",
           "sha": "dd4e1db516aea983bfd5954517651679b92f9621",
           "lastSyncedAt": "2026-11-19T13:54:52.477Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1796",
+      "title": "Second Largest Digit in a String",
+      "slug": "second-largest-digit-in-a-string",
+      "problemName": "1796-second-largest-digit-in-a-string",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/second-largest-digit-in-a-string/",
+      "folderPath": "Leetcode-practice/1796-second-largest-digit-in-a-string/",
+      "readmePath": "Leetcode-practice/1796-second-largest-digit-in-a-string/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "1796-second-largest-digit-in-a-string.java",
+          "path": "Leetcode-practice/1796-second-largest-digit-in-a-string/1796-second-largest-digit-in-a-string.java",
+          "sha": "8cf755b6ea9929a6bd534f91d447748a5eb881b7",
+          "lastSyncedAt": "2027-01-02T05:50:28.505Z"
         }
       ]
     },
